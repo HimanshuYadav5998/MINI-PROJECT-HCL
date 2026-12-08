@@ -1,0 +1,425 @@
+Student_ID,Student_Name,Department,Semester,Subject,Internal_Marks,External_Marks,Total_Marks,Maximum_Marks,Examination_Date,DQ_Status,Subject_Percentage,Grade,Pass_Status
+STU106,Yash Srivastava,CSE,3,Computer Organization and Architecture,15.0,29.0,44.0,100,2026-11-20,VALID,44.0,F,FAIL
+STU019,Kunal Nair,IT,5,Web Technology,20.0,57.0,77.0,100,2026-11-22,VALID,77.0,B,PASS
+STU045,Simran Nair,CSE,5,Design and Analysis of Algorithms,27.0,59.0,86.0,100,2026-11-18,VALID,86.0,A,PASS
+STU008,Tanvi Reddy,CSE,5,Compiler Design,14.0,22.0,36.0,100,2026-11-20,VALID,36.0,F,FAIL
+STU091,Deepak Chauhan,IT,5,Computer Networks,19.0,38.0,57.0,100,2026-11-18,VALID,57.0,D,PASS
+STU096,Pooja Agarwal,ECE,3,Electronic Devices,22.0,46.0,68.0,100,2026-11-16,VALID,68.0,C,PASS
+STU039,Aadhya Kumar,ECE,3,Digital System Design,26.0,55.0,81.0,100,2026-11-22,VALID,81.0,A,PASS
+STU039,Aadhya Kumar,ECE,3,Electronic Devices,27.0,56.0,83.0,100,2026-11-16,VALID,83.0,A,PASS
+STU042,Krishna Nair,CSE,3,Discrete Mathematics,20.0,49.0,69.0,100,2026-11-18,VALID,69.0,C,PASS
+STU044,Arjun Mishra,CSE,5,Web Technology,14.0,39.0,53.0,100,2026-11-22,VALID,53.0,D,PASS
+STU104,Tanvi Singh,ECE,3,Electronic Devices,11.0,15.0,26.0,100,2026-11-16,VALID,26.0,F,FAIL
+STU018,Sakshi Verma,ME,5,Manufacturing Processes,19.0,43.0,62.0,100,2026-11-20,VALID,62.0,C,PASS
+STU050,Nikhil Yadav,CSE,3,Data Structures,16.0,45.0,61.0,100,2026-11-16,VALID,61.0,C,PASS
+STU084,Anjali Jain,IT,3,Data Structures,17.0,45.0,62.0,100,2026-11-16,VALID,62.0,C,PASS
+STU010,Ayush Pandey,CSE,5,Web Technology,15.0,20.0,35.0,100,2026-11-22,VALID,35.0,F,FAIL
+STU036,Khushi Singh,CSE,5,Design and Analysis of Algorithms,23.0,51.0,74.0,100,2026-11-18,VALID,74.0,B,PASS
+STU068,Gaurav Singh,IT,3,Object Oriented Programming,21.0,52.0,73.0,100,2026-11-22,VALID,73.0,B,PASS
+STU019,Kunal Nair,IT,5,Database Management Systems,22.0,49.0,71.0,100,2026-11-16,VALID,71.0,B,PASS
+STU003,Sneha Nair,ECE,5,Microprocessors and Microcontrollers,15.0,30.0,45.0,100,2026-11-18,VALID,45.0,F,FAIL
+STU070,Gaurav Nair,ECE,3,Network Analysis,22.0,52.0,74.0,100,2026-11-20,VALID,74.0,B,PASS
+STU072,Yash Verma,ME,5,Heat and Mass Transfer,10.0,15.0,25.0,100,2026-11-16,VALID,25.0,F,FAIL
+STU073,Kunal Agarwal,CSE,5,Design and Analysis of Algorithms,15.0,47.0,62.0,100,2026-11-18,VALID,62.0,C,PASS
+STU098,Ananya Patel,CSE,5,Database Management Systems,27.0,61.0,88.0,100,2026-11-16,VALID,88.0,A,PASS
+STU014,Riya Reddy,IT,5,Web Technology,18.0,34.0,52.0,100,2026-11-22,VALID,52.0,D,PASS
+STU036,Khushi Singh,CSE,5,Database Management Systems,25.0,63.0,88.0,100,2026-11-16,VALID,88.0,A,PASS
+STU049,Kabir Tyagi,ME,5,Manufacturing Processes,23.0,57.0,80.0,100,2026-11-20,VALID,80.0,A,PASS
+STU037,Pooja Gupta,ECE,3,Signals and Systems,27.0,64.0,91.0,100,2026-11-18,VALID,91.0,A+,PASS
+STU098,Ananya Patel,CSE,5,Design and Analysis of Algorithms,23.0,53.0,76.0,100,2026-11-18,VALID,76.0,B,PASS
+STU062,Kunal Srivastava,ME,5,Machine Design,14.0,29.0,43.0,100,2026-11-18,VALID,43.0,F,FAIL
+STU067,Aadhya Pandey,ECE,3,Signals and Systems,6.0,14.0,20.0,100,2026-11-18,VALID,20.0,F,FAIL
+STU032,Kavya Malhotra,ME,5,Manufacturing Processes,15.0,35.0,50.0,100,2026-11-20,VALID,50.0,D,PASS
+STU064,Vikas Saxena,IT,3,Discrete Mathematics,23.0,44.0,67.0,100,2026-11-18,VALID,67.0,C,PASS
+STU076,Rahul Reddy,CSE,3,Computer Organization and Architecture,23.0,53.0,76.0,100,2026-11-20,VALID,76.0,B,PASS
+STU024,Sneha Joshi,ME,5,Machine Design,16.0,31.0,47.0,100,2026-11-18,VALID,47.0,F,FAIL
+STU053,Khushi Reddy,IT,5,Database Management Systems,10.0,23.0,33.0,100,2026-11-16,VALID,33.0,F,FAIL
+STU020,Diya Rawat,ECE,3,Signals and Systems,7.0,14.0,21.0,100,2026-11-18,VALID,21.0,F,FAIL
+STU089,Kabir Agarwal,ECE,3,Network Analysis,23.0,49.0,72.0,100,2026-11-20,VALID,72.0,B,PASS
+STU081,Sai Gupta,CSE,5,Database Management Systems,28.0,69.0,97.0,100,2026-11-16,VALID,97.0,A+,PASS
+STU097,Simran Malhotra,ECE,5,Electromagnetic Field Theory,22.0,39.0,61.0,100,2026-11-22,VALID,61.0,C,PASS
+STU056,Diya Patel,CSE,5,Database Management Systems,10.0,23.0,33.0,100,2026-11-16,VALID,33.0,F,FAIL
+STU038,Harsh Pandey,CSE,3,Data Structures,23.0,51.0,74.0,100,2026-11-16,VALID,74.0,B,PASS
+STU020,Diya Rawat,ECE,3,Network Analysis,9.0,24.0,33.0,100,2026-11-20,VALID,33.0,F,FAIL
+STU019,Kunal Nair,IT,5,Computer Networks,26.0,56.0,82.0,100,2026-11-18,VALID,82.0,A,PASS
+STU009,Rahul Gupta,CSE,3,Discrete Mathematics,25.0,49.0,74.0,100,2026-11-18,VALID,74.0,B,PASS
+STU030,Muskan Tyagi,IT,5,Database Management Systems,,,,100,2026-11-16,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU075,Reyansh Saxena,ME,3,Thermodynamics,8.0,27.0,35.0,100,2026-11-18,VALID,35.0,F,FAIL
+STU020,Diya Rawat,ECE,3,Electronic Devices,10.0,15.0,25.0,100,2026-11-16,VALID,25.0,F,FAIL
+STU095,Kavya Joshi,ME,5,Heat and Mass Transfer,17.0,36.0,53.0,100,2026-11-16,VALID,53.0,D,PASS
+STU095,Kavya Joshi,ME,5,Machine Design,20.0,47.0,67.0,100,2026-11-18,VALID,67.0,C,PASS
+STU004,Arjun Mehta,CSE,3,Python Programming,13.0,31.0,44.0,100,2026-11-22,VALID,44.0,F,FAIL
+STU103,Reyansh Pandey,IT,5,Software Engineering,19.0,43.0,62.0,100,2026-11-20,VALID,62.0,C,PASS
+STU050,Nikhil Yadav,CSE,3,Computer Organization and Architecture,23.0,49.0,72.0,100,2026-11-20,VALID,72.0,B,PASS
+STU001,Arjun Patel,ECE,5,Analog Communication,27.0,63.0,90.0,100,2026-11-16,VALID,90.0,A+,PASS
+STU005,Rohan Gupta,IT,5,Web Technology,21.0,48.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU069,Diya Tiwari,CSE,5,Web Technology,17.0,43.0,60.0,100,2026-11-22,VALID,60.0,C,PASS
+STU071,Vivaan Kumar,CSE,5,Web Technology,26.0,56.0,82.0,100,2026-11-22,VALID,82.0,A,PASS
+STU015,Amit Pandey,CSE,3,Data Structures,15.0,32.0,47.0,100,2026-11-16,VALID,47.0,F,FAIL
+STU044,Arjun Mishra,CSE,5,Database Management Systems,12.0,32.0,44.0,100,2026-11-16,VALID,44.0,F,FAIL
+STU021,Krishna Patel,CSE,5,Compiler Design,17.0,46.0,63.0,100,2026-11-20,VALID,63.0,C,PASS
+STU049,Kabir Tyagi,ME,5,Heat and Mass Transfer,22.0,56.0,78.0,100,2026-11-16,VALID,78.0,B,PASS
+STU075,Reyansh Saxena,ME,3,Fluid Mechanics,15.0,33.0,48.0,100,2026-11-22,VALID,48.0,F,FAIL
+STU020,Diya Rawat,ECE,3,Digital System Design,10.0,24.0,34.0,100,2026-11-22,VALID,34.0,F,FAIL
+STU023,Aditya Malhotra,IT,3,Digital Electronics,19.0,46.0,65.0,100,2026-11-20,VALID,65.0,C,PASS
+STU092,Ritika Gupta,ECE,5,Microprocessors and Microcontrollers,25.0,59.0,84.0,100,2026-11-18,VALID,84.0,A,PASS
+STU007,Muskan Patel,IT,3,Discrete Mathematics,20.0,38.0,58.0,100,2026-11-18,VALID,58.0,D,PASS
+STU099,Ananya Mehta,CSE,5,Database Management Systems,19.0,54.0,73.0,100,2026-11-16,VALID,73.0,B,PASS
+STU046,Sneha Reddy,IT,5,Computer Networks,15.0,33.0,48.0,100,2026-11-18,VALID,48.0,F,FAIL
+STU045,Simran Nair,CSE,5,Database Management Systems,18.0,42.0,60.0,100,2026-11-16,VALID,60.0,C,PASS
+STU011,Rahul Chauhan,IT,3,Digital Electronics,14.0,34.0,48.0,100,2026-11-20,VALID,48.0,F,FAIL
+STU047,Ayush Chauhan,IT,3,Data Structures,20.0,48.0,68.0,100,2026-11-16,VALID,68.0,C,PASS
+STU105,Tanvi Mishra,ME,3,Materials Engineering,23.0,61.0,84.0,100,2026-11-20,VALID,84.0,A,PASS
+STU027,Kavya Pandey,CSE,3,Data Structures,24.0,60.0,84.0,100,2026-11-16,VALID,84.0,A,PASS
+STU096,Pooja Agarwal,ECE,3,Signals and Systems,20.0,58.0,78.0,100,2026-11-18,VALID,78.0,B,PASS
+STU106,Yash Srivastava,CSE,3,Discrete Mathematics,14.0,78.0,92.0,100,2026-11-18,INVALID_MARKS,,INVALID,INVALID
+STU070,Gaurav Nair,ECE,3,Signals and Systems,18.0,44.0,62.0,100,2026-11-18,VALID,62.0,C,PASS
+STU006,Amit Malhotra,CSE,3,Computer Organization and Architecture,9.0,25.0,34.0,100,2026-11-20,VALID,34.0,F,FAIL
+STU012,Ishaan Bansal,CSE,5,Compiler Design,14.0,39.0,53.0,100,2026-11-20,VALID,53.0,D,PASS
+STU072,Yash Verma,ME,5,Machine Design,13.0,27.0,40.0,100,2026-11-18,VALID,40.0,F,FAIL
+STU029,Amit Yadav,IT,3,Discrete Mathematics,29.0,60.0,89.0,100,2026-11-18,VALID,89.0,A,PASS
+STU024,Sneha Joshi,ME,5,Manufacturing Processes,15.0,44.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU095,Kavya Joshi,ME,5,Theory of Machines,19.0,56.0,75.0,100,2026-11-22,VALID,75.0,B,PASS
+STU015,Amit Pandey,CSE,3,Discrete Mathematics,14.0,31.0,45.0,100,2026-11-18,VALID,45.0,F,FAIL
+STU032,Kavya Malhotra,ME,5,Heat and Mass Transfer,14.0,40.0,54.0,100,2026-11-16,VALID,54.0,D,PASS
+STU007,Muskan Patel,IT,3,Data Structures,18.0,44.0,62.0,100,2026-11-16,VALID,62.0,C,PASS
+STU005,Rohan Gupta,IT,5,Computer Networks,25.0,60.0,85.0,100,2026-11-18,VALID,85.0,A,PASS
+STU017,Arjun Saxena,CSE,5,Compiler Design,12.0,26.0,38.0,100,2026-11-20,VALID,38.0,F,FAIL
+STU034,Anjali Chauhan,CSE,5,Database Management Systems,24.0,50.0,74.0,100,2026-11-16,VALID,74.0,B,PASS
+STU102,Arjun Gupta,CSE,5,Web Technology,,54.0,,100,2026-11-22,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU008,Tanvi Reddy,CSE,5,Web Technology,15.0,20.0,35.0,100,2026-11-22,VALID,35.0,F,FAIL
+STU022,Tanvi Chauhan,IT,3,Data Structures,18.0,38.0,56.0,100,2026-11-16,VALID,56.0,D,PASS
+STU074,Anjali Agarwal,CSE,3,Computer Organization and Architecture,19.0,52.0,71.0,100,2026-11-20,VALID,71.0,B,PASS
+STU043,Nikhil Mehta,ME,3,Engineering Mechanics,18.0,40.0,58.0,100,2026-11-16,VALID,58.0,D,PASS
+STU058,Rahul Srivastava,IT,3,Data Structures,19.0,43.0,62.0,100,2026-11-16,VALID,62.0,C,PASS
+STU105,Tanvi Mishra,ME,3,Engineering Mechanics,24.0,54.0,78.0,100,2026-11-16,VALID,78.0,B,PASS
+STU072,Yash Verma,ME,5,Theory of Machines,9.0,26.0,35.0,100,2026-11-22,VALID,35.0,F,FAIL
+STU084,Anjali Jain,IT,3,Discrete Mathematics,18.0,34.0,52.0,100,2026-11-18,VALID,52.0,D,PASS
+STU082,Simran Mehta,ECE,3,Electronic Devices,21.0,44.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU002,Shivam Pandey,IT,3,Discrete Mathematics,20.0,46.0,66.0,100,2026-11-18,VALID,66.0,C,PASS
+STU012,Ishaan Bansal,CSE,5,Design and Analysis of Algorithms,12.0,27.0,39.0,100,2026-11-18,VALID,39.0,F,FAIL
+STU055,Pooja Mehta,ME,5,Manufacturing Processes,14.0,37.0,51.0,100,2026-11-20,VALID,51.0,D,PASS
+STU084,Anjali Jain,IT,3,Object Oriented Programming,20.0,49.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU093,Aadhya Gupta,IT,5,Web Technology,15.0,36.0,51.0,100,2026-11-22,VALID,51.0,D,PASS
+STU089,Kabir Agarwal,ECE,3,Electronic Devices,20.0,45.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU005,Rohan Gupta,IT,5,Database Management Systems,22.0,59.0,81.0,100,2026-11-16,VALID,81.0,A,PASS
+STU100,Khushi Pandey,ME,5,Manufacturing Processes,19.0,40.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU033,Riya Mishra,ME,5,Theory of Machines,15.0,38.0,53.0,100,2026-11-22,VALID,53.0,D,PASS
+STU077,Gaurav Tyagi,CSE,5,Web Technology,19.0,44.0,63.0,100,2026-11-22,VALID,63.0,C,PASS
+STU001,Arjun Patel,ECE,5,Electromagnetic Field Theory,26.0,64.0,90.0,100,2026-11-22,VALID,90.0,A+,PASS
+STU005,Rohan Gupta,IT,5,Software Engineering,27.0,55.0,82.0,100,2026-11-20,VALID,82.0,A,PASS
+STU096,Pooja Agarwal,ECE,3,Network Analysis,20.0,45.0,65.0,100,2026-11-20,VALID,65.0,C,PASS
+STU016,Pooja Kumar,IT,3,Data Structures,18.0,48.0,66.0,100,2026-11-16,VALID,66.0,C,PASS
+STU092,Ritika Gupta,ECE,5,Electromagnetic Field Theory,24.0,61.0,85.0,100,2026-11-22,VALID,85.0,A,PASS
+STU101,Muskan Agarwal,IT,5,Computer Networks,19.0,33.0,52.0,100,2026-11-18,VALID,52.0,D,PASS
+STU016,Pooja Kumar,IT,3,Object Oriented Programming,20.0,47.0,67.0,100,2026-11-22,VALID,67.0,C,PASS
+STU028,Neha Verma,CSE,3,Computer Organization and Architecture,11.0,36.0,47.0,100,2026-11-20,VALID,47.0,F,FAIL
+STU069,Diya Tiwari,CSE,5,Database Management Systems,24.0,48.0,72.0,100,2026-11-16,VALID,72.0,B,PASS
+STU050,Nikhil Yadav,CSE,3,Python Programming,26.0,57.0,83.0,100,2026-11-22,VALID,83.0,A,PASS
+STU008,Tanvi Reddy,CSE,5,Design and Analysis of Algorithms,14.0,32.0,46.0,100,2026-11-18,VALID,46.0,F,FAIL
+STU081,Sai Gupta,CSE,5,Compiler Design,26.0,55.0,81.0,100,2026-11-20,VALID,81.0,A,PASS
+STU051,Ayush Singh,ME,3,Fluid Mechanics,26.0,60.0,86.0,100,2026-11-22,VALID,86.0,A,PASS
+STU053,Khushi Reddy,IT,5,Computer Networks,14.0,26.0,40.0,100,2026-11-18,VALID,40.0,F,FAIL
+STU007,Muskan Patel,IT,3,Digital Electronics,26.0,55.0,81.0,100,2026-11-20,VALID,81.0,A,PASS
+STU002,Shivam Pandey,IT,3,Object Oriented Programming,21.0,48.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU102,Arjun Gupta,CSE,5,Compiler Design,27.0,68.0,95.0,100,2026-11-20,VALID,95.0,A+,PASS
+STU098,Ananya Patel,CSE,5,Web Technology,21.0,50.0,71.0,100,2026-11-22,VALID,71.0,B,PASS
+STU028,Neha Verma,CSE,3,Data Structures,7.0,14.0,21.0,100,2026-11-16,VALID,21.0,F,FAIL
+STU026,Simran Singh,IT,5,Computer Networks,19.0,45.0,64.0,100,2026-11-18,VALID,64.0,C,PASS
+STU100,Khushi Pandey,ME,5,Theory of Machines,23.0,66.0,89.0,100,2026-11-22,VALID,89.0,A,PASS
+STU101,Muskan Agarwal,IT,5,Software Engineering,24.0,46.0,70.0,100,2026-11-20,VALID,70.0,B,PASS
+STU030,Muskan Tyagi,IT,5,Software Engineering,20.0,49.0,69.0,100,2026-11-20,VALID,69.0,C,PASS
+STU029,Amit Yadav,IT,3,Digital Electronics,27.0,70.0,97.0,100,2026-11-20,VALID,97.0,A+,PASS
+STU035,Arjun Pandey,IT,5,Computer Networks,17.0,45.0,62.0,100,2026-11-18,VALID,62.0,C,PASS
+STU080,Aadhya Sharma,CSE,3,Computer Organization and Architecture,23.0,62.0,85.0,100,2026-11-20,VALID,85.0,A,PASS
+STU072,Yash Verma,ME,5,Manufacturing Processes,8.0,19.0,27.0,100,2026-11-20,VALID,27.0,F,FAIL
+STU040,Vikas Tyagi,ECE,3,Signals and Systems,21.0,51.0,72.0,100,2026-11-18,VALID,72.0,B,PASS
+STU096,Pooja Agarwal,ECE,3,Digital System Design,25.0,55.0,80.0,100,2026-11-22,VALID,80.0,A,PASS
+STU095,Kavya Joshi,ME,5,Manufacturing Processes,20.0,48.0,68.0,100,2026-11-20,VALID,68.0,C,PASS
+STU103,Reyansh Pandey,IT,5,Web Technology,18.0,36.0,54.0,100,2026-11-22,VALID,54.0,D,PASS
+STU039,Aadhya Kumar,ECE,3,Signals and Systems,30.0,70.0,100.0,100,2026-11-18,VALID,100.0,A+,PASS
+STU046,Sneha Reddy,IT,5,Database Management Systems,15.0,27.0,42.0,100,2026-11-16,VALID,42.0,F,FAIL
+STU028,Neha Verma,CSE,3,Discrete Mathematics,12.0,28.0,40.0,100,2026-11-18,VALID,40.0,F,FAIL
+STU094,Aadhya Malhotra,CSE,3,Computer Organization and Architecture,18.0,45.0,63.0,100,2026-11-20,VALID,63.0,C,PASS
+STU049,Kabir Tyagi,ME,5,Theory of Machines,23.0,52.0,75.0,100,2026-11-22,VALID,75.0,B,PASS
+STU089,Kabir Agarwal,ECE,3,Digital System Design,20.0,47.0,67.0,100,2026-11-22,VALID,67.0,C,PASS
+STU102,Arjun Gupta,CSE,5,Design and Analysis of Algorithms,27.0,68.0,95.0,100,2026-11-18,VALID,95.0,A+,PASS
+STU021,Krishna Patel,CSE,5,Web Technology,16.0,35.0,51.0,100,2026-11-22,VALID,51.0,D,PASS
+STU062,Kunal Srivastava,ME,5,Theory of Machines,19.0,35.0,54.0,100,2026-11-22,VALID,54.0,D,PASS
+STU053,Khushi Reddy,IT,5,Software Engineering,8.0,22.0,30.0,100,2026-11-20,VALID,30.0,F,FAIL
+STU019,Kunal Nair,IT,5,Software Engineering,26.0,46.0,72.0,100,2026-11-20,VALID,72.0,B,PASS
+STU052,Yash Sharma,CSE,3,Data Structures,25.0,53.0,78.0,100,2026-11-16,VALID,78.0,B,PASS
+STU039,Aadhya Kumar,ECE,3,Network Analysis,30.0,65.0,95.0,100,2026-11-20,VALID,95.0,A+,PASS
+STU030,Muskan Tyagi,IT,5,Web Technology,19.0,45.0,64.0,100,2026-11-22,VALID,64.0,C,PASS
+STU057,Vikas Pandey,CSE,5,Web Technology,24.0,64.0,88.0,100,2026-11-22,VALID,88.0,A,PASS
+STU064,Vikas Saxena,IT,3,Object Oriented Programming,19.0,44.0,63.0,100,2026-11-22,VALID,63.0,C,PASS
+STU086,Neha Mehta,CSE,3,Computer Organization and Architecture,19.0,46.0,65.0,100,2026-11-20,VALID,65.0,C,PASS
+STU060,Kabir Gupta,ME,3,Materials Engineering,12.0,19.0,31.0,100,2026-11-20,VALID,31.0,F,FAIL
+STU091,Deepak Chauhan,IT,5,Database Management Systems,14.0,37.0,51.0,100,2026-11-16,VALID,51.0,D,PASS
+STU054,Khushi Tyagi,CSE,5,Web Technology,17.0,44.0,61.0,100,2026-11-22,VALID,61.0,C,PASS
+STU044,Arjun Mishra,CSE,5,Design and Analysis of Algorithms,15.0,39.0,54.0,100,2026-11-18,VALID,54.0,D,PASS
+STU105,Tanvi Mishra,ME,3,Fluid Mechanics,29.0,70.0,99.0,100,2026-11-22,VALID,99.0,A+,PASS
+STU088,Krishna Chauhan,CSE,3,Discrete Mathematics,17.0,41.0,58.0,100,2026-11-18,VALID,58.0,D,PASS
+STU010,Ayush Pandey,CSE,5,Database Management Systems,9.0,28.0,37.0,100,2026-11-16,VALID,37.0,F,FAIL
+STU035,Arjun Pandey,IT,5,Web Technology,25.0,56.0,81.0,100,2026-11-22,VALID,81.0,A,PASS
+STU079,Saanvi Yadav,ME,3,Materials Engineering,15.0,27.0,42.0,100,2026-11-20,VALID,42.0,F,FAIL
+STU087,Neha Pandey,CSE,5,Compiler Design,17.0,42.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU068,Gaurav Singh,IT,3,Data Structures,22.0,48.0,70.0,100,2026-11-16,VALID,70.0,B,PASS
+STU058,Rahul Srivastava,IT,3,Object Oriented Programming,22.0,92.0,114.0,100,2026-11-22,INVALID_MARKS,,INVALID,INVALID
+STU015,Amit Pandey,CSE,3,Python Programming,22.0,46.0,68.0,100,2026-11-22,VALID,68.0,C,PASS
+STU028,Neha Verma,CSE,3,Python Programming,14.0,34.0,48.0,100,2026-11-22,VALID,48.0,F,FAIL
+STU080,Aadhya Sharma,CSE,3,Data Structures,30.0,65.0,95.0,100,2026-11-16,VALID,95.0,A+,PASS
+STU080,Aadhya Sharma,CSE,3,Discrete Mathematics,22.0,55.0,77.0,100,2026-11-18,VALID,77.0,B,PASS
+STU002,Shivam Pandey,IT,3,Digital Electronics,19.0,52.0,71.0,100,2026-11-20,VALID,71.0,B,PASS
+STU078,Riya Tiwari,IT,3,Digital Electronics,24.0,53.0,77.0,100,2026-11-20,VALID,77.0,B,PASS
+STU075,Reyansh Saxena,ME,3,Engineering Mechanics,12.0,32.0,44.0,100,2026-11-16,VALID,44.0,F,FAIL
+STU040,Vikas Tyagi,ECE,3,Network Analysis,23.0,47.0,70.0,100,2026-11-20,VALID,70.0,B,PASS
+STU038,Harsh Pandey,CSE,3,Computer Organization and Architecture,15.0,40.0,55.0,100,2026-11-20,VALID,55.0,D,PASS
+STU003,Sneha Nair,ECE,5,Control Systems,16.0,31.0,47.0,100,2026-11-20,VALID,47.0,F,FAIL
+STU057,Vikas Pandey,CSE,5,Design and Analysis of Algorithms,22.0,45.0,67.0,100,2026-11-18,VALID,67.0,C,PASS
+STU026,Simran Singh,IT,5,Web Technology,17.0,43.0,60.0,100,2026-11-22,VALID,60.0,C,PASS
+STU021,Krishna Patel,CSE,5,Design and Analysis of Algorithms,17.0,34.0,51.0,100,2026-11-18,VALID,51.0,D,PASS
+STU062,Kunal Srivastava,ME,5,Heat and Mass Transfer,11.0,24.0,35.0,100,2026-11-16,VALID,35.0,F,FAIL
+STU089,Kabir Agarwal,ECE,3,Signals and Systems,27.0,58.0,85.0,100,2026-11-18,VALID,85.0,A,PASS
+STU042,Krishna Nair,CSE,3,Python Programming,19.0,42.0,61.0,100,2026-11-22,VALID,61.0,C,PASS
+STU102,Arjun Gupta,CSE,5,Database Management Systems,24.0,68.0,92.0,100,2026-11-16,VALID,92.0,A+,PASS
+STU086,Neha Mehta,CSE,3,Data Structures,15.0,35.0,50.0,100,2026-11-16,VALID,50.0,D,PASS
+STU063,Vikas Rawat,ME,3,Materials Engineering,13.0,40.0,53.0,100,2026-11-20,VALID,53.0,D,PASS
+STU049,Kabir Tyagi,ME,5,Machine Design,28.0,70.0,98.0,100,2026-11-18,VALID,98.0,A+,PASS
+STU090,Harsh Rawat,CSE,5,Compiler Design,14.0,25.0,39.0,100,2026-11-20,VALID,39.0,F,FAIL
+STU023,Aditya Malhotra,IT,3,Discrete Mathematics,15.0,32.0,47.0,100,2026-11-18,VALID,47.0,F,FAIL
+STU056,Diya Patel,CSE,5,Compiler Design,14.0,48.0,62.0,100,2026-11-20,VALID,62.0,C,PASS
+STU041,Mohit Pandey,ECE,5,Electromagnetic Field Theory,21.0,48.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU053,Khushi Reddy,IT,5,Web Technology,10.0,33.0,43.0,100,2026-11-22,VALID,43.0,F,FAIL
+STU037,Pooja Gupta,ECE,3,Digital System Design,25.0,62.0,87.0,100,2026-11-22,VALID,87.0,A,PASS
+STU001,Arjun Patel,ECE,5,Control Systems,19.0,30.0,49.0,100,2026-11-20,VALID,49.0,F,FAIL
+STU024,Sneha Joshi,ME,5,Heat and Mass Transfer,15.0,30.0,45.0,100,2026-11-16,VALID,45.0,F,FAIL
+STU018,Sakshi Verma,ME,5,Machine Design,16.0,42.0,58.0,100,2026-11-18,VALID,58.0,D,PASS
+STU063,Vikas Rawat,ME,3,Engineering Mechanics,18.0,50.0,68.0,100,2026-11-16,VALID,68.0,C,PASS
+STU031,Anjali Patel,CSE,5,Web Technology,17.0,40.0,57.0,100,2026-11-22,VALID,57.0,D,PASS
+STU025,Harsh Patel,IT,3,Data Structures,10.0,19.0,29.0,100,2026-11-16,VALID,29.0,F,FAIL
+STU036,Khushi Singh,CSE,5,Web Technology,25.0,60.0,85.0,100,2026-11-22,VALID,85.0,A,PASS
+STU083,Tanvi Yadav,ME,5,Theory of Machines,19.0,41.0,60.0,100,2026-11-22,VALID,60.0,C,PASS
+STU063,Vikas Rawat,ME,3,Thermodynamics,15.0,28.0,43.0,100,2026-11-18,VALID,43.0,F,FAIL
+STU025,Harsh Patel,IT,3,Discrete Mathematics,9.0,18.0,27.0,100,2026-11-18,VALID,27.0,F,FAIL
+STU094,Aadhya Malhotra,CSE,3,Python Programming,19.0,49.0,68.0,100,2026-11-22,VALID,68.0,C,PASS
+STU018,Sakshi Verma,ME,5,Heat and Mass Transfer,17.0,44.0,61.0,100,2026-11-16,VALID,61.0,C,PASS
+STU006,Amit Malhotra,CSE,3,Python Programming,13.0,31.0,44.0,100,2026-11-22,VALID,44.0,F,FAIL
+STU010,Ayush Pandey,CSE,5,Design and Analysis of Algorithms,14.0,32.0,46.0,100,2026-11-18,VALID,46.0,F,FAIL
+STU037,Pooja Gupta,ECE,3,Electronic Devices,24.0,59.0,83.0,100,2026-11-16,VALID,83.0,A,PASS
+STU031,Anjali Patel,CSE,5,Compiler Design,18.0,33.0,51.0,100,2026-11-20,VALID,51.0,D,PASS
+STU059,Vivaan Yadav,ME,5,Manufacturing Processes,13.0,34.0,47.0,100,2026-11-20,VALID,47.0,F,FAIL
+STU051,Ayush Singh,ME,3,Materials Engineering,25.0,48.0,73.0,100,2026-11-20,VALID,73.0,B,PASS
+STU046,Sneha Reddy,IT,5,Software Engineering,9.0,22.0,31.0,100,2026-11-20,VALID,31.0,F,FAIL
+STU017,Arjun Saxena,CSE,5,Web Technology,19.0,40.0,59.0,100,2026-11-22,VALID,59.0,D,PASS
+STU105,Tanvi Mishra,ME,3,Thermodynamics,26.0,60.0,86.0,100,2026-11-18,VALID,86.0,A,PASS
+STU066,Deepak Sharma,ECE,5,Microprocessors and Microcontrollers,45.0,46.0,91.0,100,2026-11-18,INVALID_MARKS,,INVALID,INVALID
+STU085,Mohit Yadav,CSE,3,Computer Organization and Architecture,14.0,30.0,44.0,100,2026-11-20,VALID,44.0,F,FAIL
+STU076,Rahul Reddy,CSE,3,Discrete Mathematics,22.0,50.0,72.0,100,2026-11-18,VALID,72.0,B,PASS
+STU088,Krishna Chauhan,CSE,3,Python Programming,18.0,41.0,59.0,100,2026-11-22,VALID,59.0,D,PASS
+STU086,Neha Mehta,CSE,3,Discrete Mathematics,12.0,28.0,40.0,100,2026-11-18,VALID,40.0,F,FAIL
+STU058,Rahul Srivastava,IT,3,Discrete Mathematics,17.0,42.0,59.0,100,2026-11-18,VALID,59.0,D,PASS
+STU032,Kavya Malhotra,ME,5,Machine Design,12.0,26.0,38.0,100,2026-11-18,VALID,38.0,F,FAIL
+STU037,Pooja Gupta,ECE,3,Network Analysis,20.0,52.0,72.0,100,2026-11-20,VALID,72.0,B,PASS
+STU083,Tanvi Yadav,ME,5,Machine Design,19.0,36.0,55.0,100,2026-11-18,VALID,55.0,D,PASS
+STU066,Deepak Sharma,ECE,5,Control Systems,23.0,47.0,70.0,100,2026-11-20,VALID,70.0,B,PASS
+STU056,Diya Patel,CSE,5,Web Technology,21.0,48.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU022,Tanvi Chauhan,IT,3,Digital Electronics,18.0,41.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU091,Deepak Chauhan,IT,5,Software Engineering,15.0,30.0,45.0,100,2026-11-20,VALID,45.0,F,FAIL
+STU055,Pooja Mehta,ME,5,Theory of Machines,14.0,40.0,54.0,100,2026-11-22,VALID,54.0,D,PASS
+STU060,Kabir Gupta,ME,3,Fluid Mechanics,8.0,15.0,23.0,100,2026-11-22,VALID,23.0,F,FAIL
+STU098,Ananya Patel,CSE,5,Compiler Design,24.0,57.0,81.0,100,2026-11-20,VALID,81.0,A,PASS
+STU101,Muskan Agarwal,IT,5,Database Management Systems,17.0,33.0,50.0,100,2026-11-16,VALID,50.0,D,PASS
+STU071,Vivaan Kumar,CSE,5,Database Management Systems,30.0,70.0,100.0,100,2026-11-16,VALID,100.0,A+,PASS
+STU082,Simran Mehta,ECE,3,Signals and Systems,14.0,,,100,2026-11-18,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU046,Sneha Reddy,IT,5,Web Technology,12.0,33.0,45.0,100,2026-11-22,VALID,45.0,F,FAIL
+STU060,Kabir Gupta,ME,3,Thermodynamics,16.0,32.0,48.0,100,2026-11-18,VALID,48.0,F,FAIL
+STU077,Gaurav Tyagi,CSE,5,Design and Analysis of Algorithms,24.0,47.0,71.0,100,2026-11-18,VALID,71.0,B,PASS
+STU062,Kunal Srivastava,ME,5,Manufacturing Processes,15.0,35.0,50.0,100,2026-11-20,VALID,50.0,D,PASS
+STU077,Gaurav Tyagi,CSE,5,Database Management Systems,22.0,35.0,57.0,100,2026-11-16,VALID,57.0,D,PASS
+STU033,Riya Mishra,ME,5,Machine Design,20.0,40.0,60.0,100,2026-11-18,VALID,60.0,C,PASS
+STU010,Ayush Pandey,CSE,5,Compiler Design,14.0,22.0,36.0,100,2026-11-20,VALID,36.0,F,FAIL
+STU003,Sneha Nair,ECE,5,Electromagnetic Field Theory,11.0,29.0,40.0,100,2026-11-22,VALID,40.0,F,FAIL
+STU073,Kunal Agarwal,CSE,5,Web Technology,19.0,34.0,53.0,100,2026-11-22,VALID,53.0,D,PASS
+STU047,Ayush Chauhan,IT,3,Discrete Mathematics,26.0,70.0,96.0,100,2026-11-18,VALID,96.0,A+,PASS
+STU078,Riya Tiwari,IT,3,Object Oriented Programming,19.0,38.0,57.0,100,2026-11-22,VALID,57.0,D,PASS
+STU069,Diya Tiwari,CSE,5,Compiler Design,17.0,42.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU029,Amit Yadav,IT,3,Data Structures,20.0,49.0,69.0,100,2026-11-16,VALID,69.0,C,PASS
+STU045,Simran Nair,CSE,5,Web Technology,24.0,50.0,74.0,100,2026-11-22,VALID,74.0,B,PASS
+STU093,Aadhya Gupta,IT,5,Computer Networks,19.0,44.0,63.0,100,2026-11-18,VALID,63.0,C,PASS
+STU079,Saanvi Yadav,ME,3,Engineering Mechanics,16.0,36.0,52.0,100,2026-11-16,VALID,52.0,D,PASS
+STU073,Kunal Agarwal,CSE,5,Compiler Design,20.0,37.0,57.0,100,2026-11-20,VALID,57.0,D,PASS
+STU071,Vivaan Kumar,CSE,5,Design and Analysis of Algorithms,27.0,60.0,87.0,100,2026-11-18,VALID,87.0,A,PASS
+STU030,Muskan Tyagi,IT,5,Computer Networks,20.0,45.0,65.0,100,2026-11-18,VALID,65.0,C,PASS
+STU100,Khushi Pandey,ME,5,Machine Design,24.0,49.0,73.0,100,2026-11-18,VALID,73.0,B,PASS
+STU075,Reyansh Saxena,ME,3,Materials Engineering,10.0,13.0,23.0,100,2026-11-20,VALID,23.0,F,FAIL
+STU104,Tanvi Singh,ECE,3,Network Analysis,12.0,25.0,37.0,100,2026-11-20,VALID,37.0,F,FAIL
+STU092,Ritika Gupta,ECE,5,Analog Communication,21.0,53.0,74.0,100,2026-11-16,VALID,74.0,B,PASS
+STU059,Vivaan Yadav,ME,5,Machine Design,17.0,29.0,46.0,100,2026-11-18,VALID,46.0,F,FAIL
+STU067,Aadhya Pandey,ECE,3,Network Analysis,6.0,7.0,13.0,100,2026-11-20,VALID,13.0,F,FAIL
+STU042,Krishna Nair,CSE,3,Data Structures,22.0,54.0,76.0,100,2026-11-16,VALID,76.0,B,PASS
+STU035,Arjun Pandey,IT,5,Database Management Systems,18.0,47.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU050,Nikhil Yadav,CSE,3,Discrete Mathematics,19.0,47.0,66.0,100,2026-11-18,VALID,66.0,C,PASS
+STU065,Khushi Agarwal,CSE,3,Computer Organization and Architecture,25.0,53.0,78.0,100,2026-11-20,VALID,78.0,B,PASS
+STU059,Vivaan Yadav,ME,5,Heat and Mass Transfer,23.0,42.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU029,Amit Yadav,IT,3,Object Oriented Programming,23.0,56.0,79.0,100,2026-11-22,VALID,79.0,B,PASS
+STU031,Anjali Patel,CSE,5,Database Management Systems,15.0,28.0,43.0,100,2026-11-16,VALID,43.0,F,FAIL
+STU057,Vikas Pandey,CSE,5,Database Management Systems,19.0,51.0,70.0,100,2026-11-16,VALID,70.0,B,PASS
+STU087,Neha Pandey,CSE,5,Web Technology,21.0,55.0,76.0,100,2026-11-22,VALID,76.0,B,PASS
+STU081,Sai Gupta,CSE,5,Web Technology,19.0,41.0,60.0,100,2026-11-22,VALID,60.0,C,PASS
+STU032,Kavya Malhotra,ME,5,Theory of Machines,15.0,40.0,55.0,100,2026-11-22,VALID,55.0,D,PASS
+STU090,Harsh Rawat,CSE,5,Database Management Systems,11.0,,,100,2026-11-16,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU027,Kavya Pandey,CSE,3,Python Programming,23.0,62.0,85.0,100,2026-11-22,VALID,85.0,A,PASS
+STU034,Anjali Chauhan,CSE,5,Design and Analysis of Algorithms,22.0,43.0,65.0,100,2026-11-18,VALID,65.0,C,PASS
+STU101,Muskan Agarwal,IT,5,Web Technology,22.0,48.0,70.0,100,2026-11-22,VALID,70.0,B,PASS
+STU012,Ishaan Bansal,CSE,5,Database Management Systems,23.0,43.0,66.0,100,2026-11-16,VALID,66.0,C,PASS
+STU100,Khushi Pandey,ME,5,Heat and Mass Transfer,22.0,49.0,71.0,100,2026-11-16,VALID,71.0,B,PASS
+STU017,Arjun Saxena,CSE,5,Design and Analysis of Algorithms,12.0,27.0,39.0,100,2026-11-18,VALID,39.0,F,FAIL
+STU022,Tanvi Chauhan,IT,3,Discrete Mathematics,25.0,58.0,83.0,100,2026-11-18,VALID,83.0,A,PASS
+STU061,Sneha Tyagi,ECE,3,Network Analysis,19.0,45.0,64.0,100,2026-11-20,VALID,64.0,C,PASS
+STU047,Ayush Chauhan,IT,3,Digital Electronics,24.0,54.0,78.0,100,2026-11-20,VALID,78.0,B,PASS
+STU040,Vikas Tyagi,ECE,3,Digital System Design,21.0,44.0,65.0,100,2026-11-22,VALID,65.0,C,PASS
+STU004,Arjun Mehta,CSE,3,Data Structures,12.0,22.0,34.0,100,2026-11-16,VALID,34.0,F,FAIL
+STU009,Rahul Gupta,CSE,3,Python Programming,21.0,54.0,75.0,100,2026-11-22,VALID,75.0,B,PASS
+STU008,Tanvi Reddy,CSE,5,Database Management Systems,9.0,28.0,37.0,100,2026-11-16,VALID,37.0,F,FAIL
+STU043,Nikhil Mehta,ME,3,Materials Engineering,20.0,40.0,60.0,100,2026-11-20,VALID,60.0,C,PASS
+STU036,Khushi Singh,CSE,5,Compiler Design,27.0,56.0,83.0,100,2026-11-20,VALID,83.0,A,PASS
+STU103,Reyansh Pandey,IT,5,Computer Networks,17.0,41.0,58.0,100,2026-11-18,VALID,58.0,D,PASS
+STU103,Reyansh Pandey,IT,5,Database Management Systems,20.0,46.0,66.0,100,2026-11-16,VALID,66.0,C,PASS
+STU056,Diya Patel,CSE,5,Design and Analysis of Algorithms,16.0,32.0,48.0,100,2026-11-18,VALID,48.0,F,FAIL
+STU024,Sneha Joshi,ME,5,Theory of Machines,17.0,41.0,58.0,100,2026-11-22,VALID,58.0,D,PASS
+STU013,Khushi Rawat,ME,5,Theory of Machines,22.0,39.0,61.0,100,2026-11-22,VALID,61.0,C,PASS
+STU061,Sneha Tyagi,ECE,3,Electronic Devices,,40.0,,100,2026-11-16,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU081,Sai Gupta,CSE,5,Design and Analysis of Algorithms,21.0,55.0,76.0,100,2026-11-18,VALID,76.0,B,PASS
+STU082,Simran Mehta,ECE,3,Digital System Design,23.0,55.0,78.0,100,2026-11-22,VALID,78.0,B,PASS
+STU045,Simran Nair,CSE,5,Compiler Design,22.0,48.0,70.0,100,2026-11-20,VALID,70.0,B,PASS
+STU011,Rahul Chauhan,IT,3,Discrete Mathematics,15.0,30.0,45.0,100,2026-11-18,VALID,45.0,F,FAIL
+STU084,Anjali Jain,IT,3,Digital Electronics,17.0,49.0,66.0,100,2026-11-20,VALID,66.0,C,PASS
+STU052,Yash Sharma,CSE,3,Computer Organization and Architecture,24.0,59.0,83.0,100,2026-11-20,VALID,83.0,A,PASS
+STU071,Vivaan Kumar,CSE,5,Compiler Design,27.0,57.0,84.0,100,2026-11-20,VALID,84.0,A,PASS
+STU064,Vikas Saxena,IT,3,Digital Electronics,22.0,56.0,78.0,100,2026-11-20,VALID,78.0,B,PASS
+STU090,Harsh Rawat,CSE,5,Design and Analysis of Algorithms,10.0,22.0,32.0,100,2026-11-18,VALID,32.0,F,FAIL
+STU002,Shivam Pandey,IT,3,Data Structures,15.0,37.0,52.0,100,2026-11-16,VALID,52.0,D,PASS
+STU065,Khushi Agarwal,CSE,3,Data Structures,24.0,57.0,81.0,100,2026-11-16,VALID,81.0,A,PASS
+STU097,Simran Malhotra,ECE,5,Control Systems,17.0,49.0,66.0,100,2026-11-20,VALID,66.0,C,PASS
+STU026,Simran Singh,IT,5,Database Management Systems,23.0,49.0,72.0,100,2026-11-16,VALID,72.0,B,PASS
+STU057,Vikas Pandey,CSE,5,Compiler Design,23.0,56.0,79.0,100,2026-11-20,VALID,79.0,B,PASS
+STU093,Aadhya Gupta,IT,5,Database Management Systems,16.0,41.0,57.0,100,2026-11-16,VALID,57.0,D,PASS
+STU054,Khushi Tyagi,CSE,5,Design and Analysis of Algorithms,19.0,,,100,2026-11-18,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU043,Nikhil Mehta,ME,3,Fluid Mechanics,20.0,41.0,61.0,100,2026-11-22,VALID,61.0,C,PASS
+STU025,Harsh Patel,IT,3,Digital Electronics,12.0,18.0,30.0,100,2026-11-20,VALID,30.0,F,FAIL
+STU074,Anjali Agarwal,CSE,3,Data Structures,21.0,50.0,71.0,100,2026-11-16,VALID,71.0,B,PASS
+STU016,Pooja Kumar,IT,3,Discrete Mathematics,21.0,42.0,63.0,100,2026-11-18,VALID,63.0,C,PASS
+STU012,Ishaan Bansal,CSE,5,Web Technology,15.0,43.0,58.0,100,2026-11-22,VALID,58.0,D,PASS
+STU009,Rahul Gupta,CSE,3,Data Structures,20.0,45.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU067,Aadhya Pandey,ECE,3,Digital System Design,7.0,7.0,14.0,100,2026-11-22,VALID,14.0,F,FAIL
+STU051,Ayush Singh,ME,3,Engineering Mechanics,30.0,70.0,100.0,100,2026-11-16,VALID,100.0,A+,PASS
+STU097,Simran Malhotra,ECE,5,Analog Communication,19.0,44.0,63.0,100,2026-11-16,VALID,63.0,C,PASS
+STU007,Muskan Patel,IT,3,Object Oriented Programming,18.0,46.0,64.0,100,2026-11-22,VALID,64.0,C,PASS
+STU085,Mohit Yadav,CSE,3,Data Structures,10.0,34.0,44.0,100,2026-11-16,VALID,44.0,F,FAIL
+STU058,Rahul Srivastava,IT,3,Digital Electronics,21.0,57.0,78.0,100,2026-11-20,VALID,78.0,B,PASS
+STU066,Deepak Sharma,ECE,5,Analog Communication,23.0,61.0,84.0,100,2026-11-16,VALID,84.0,A,PASS
+STU073,Kunal Agarwal,CSE,5,Database Management Systems,14.0,28.0,42.0,100,2026-11-16,VALID,42.0,F,FAIL
+STU041,Mohit Pandey,ECE,5,Control Systems,23.0,44.0,67.0,100,2026-11-20,VALID,67.0,C,PASS
+STU093,Aadhya Gupta,IT,5,Software Engineering,15.0,37.0,52.0,100,2026-11-20,VALID,52.0,D,PASS
+STU035,Arjun Pandey,IT,5,Software Engineering,21.0,56.0,77.0,100,2026-11-20,VALID,77.0,B,PASS
+STU016,Pooja Kumar,IT,3,Digital Electronics,16.0,43.0,59.0,100,2026-11-20,VALID,59.0,D,PASS
+STU034,Anjali Chauhan,CSE,5,Web Technology,26.0,70.0,96.0,100,2026-11-22,VALID,96.0,A+,PASS
+STU033,Riya Mishra,ME,5,Heat and Mass Transfer,13.0,29.0,42.0,100,2026-11-16,VALID,42.0,F,FAIL
+STU003,Sneha Nair,ECE,5,Analog Communication,16.0,45.0,61.0,100,2026-11-16,VALID,61.0,C,PASS
+STU082,Simran Mehta,ECE,3,Network Analysis,,52.0,,100,2026-11-20,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU017,Arjun Saxena,CSE,5,Database Management Systems,18.0,48.0,66.0,100,2026-11-16,VALID,66.0,C,PASS
+STU076,Rahul Reddy,CSE,3,Data Structures,22.0,63.0,85.0,100,2026-11-16,VALID,85.0,A,PASS
+STU004,Arjun Mehta,CSE,3,Computer Organization and Architecture,9.0,25.0,34.0,100,2026-11-20,VALID,34.0,F,FAIL
+STU040,Vikas Tyagi,ECE,3,Electronic Devices,20.0,54.0,74.0,100,2026-11-16,VALID,74.0,B,PASS
+STU011,Rahul Chauhan,IT,3,Data Structures,15.0,28.0,43.0,100,2026-11-16,VALID,43.0,F,FAIL
+STU099,Ananya Mehta,CSE,5,Web Technology,23.0,60.0,83.0,100,2026-11-22,VALID,83.0,A,PASS
+STU059,Vivaan Yadav,ME,5,Theory of Machines,15.0,35.0,50.0,100,2026-11-22,VALID,50.0,D,PASS
+STU055,Pooja Mehta,ME,5,Heat and Mass Transfer,14.0,40.0,54.0,100,2026-11-16,VALID,54.0,D,PASS
+STU070,Gaurav Nair,ECE,3,Digital System Design,24.0,58.0,82.0,100,2026-11-22,VALID,82.0,A,PASS
+STU094,Aadhya Malhotra,CSE,3,Discrete Mathematics,13.0,26.0,39.0,100,2026-11-18,VALID,39.0,F,FAIL
+STU085,Mohit Yadav,CSE,3,Discrete Mathematics,15.0,38.0,53.0,100,2026-11-18,VALID,53.0,D,PASS
+STU060,Kabir Gupta,ME,3,Engineering Mechanics,11.0,40.0,51.0,100,2026-11-16,VALID,51.0,D,PASS
+STU052,Yash Sharma,CSE,3,Python Programming,,,,100,2026-11-22,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU054,Khushi Tyagi,CSE,5,Database Management Systems,20.0,43.0,63.0,100,2026-11-16,VALID,63.0,C,PASS
+STU074,Anjali Agarwal,CSE,3,Python Programming,17.0,47.0,64.0,100,2026-11-22,VALID,64.0,C,PASS
+STU099,Ananya Mehta,CSE,5,Design and Analysis of Algorithms,21.0,51.0,72.0,100,2026-11-18,VALID,72.0,B,PASS
+STU063,Vikas Rawat,ME,3,Fluid Mechanics,18.0,45.0,63.0,100,2026-11-22,VALID,63.0,C,PASS
+STU106,Yash Srivastava,CSE,3,Data Structures,15.0,29.0,44.0,100,2026-11-16,VALID,44.0,F,FAIL
+STU099,Ananya Mehta,CSE,5,Compiler Design,17.0,40.0,57.0,100,2026-11-20,VALID,57.0,D,PASS
+STU076,Rahul Reddy,CSE,3,Python Programming,25.0,60.0,85.0,100,2026-11-22,VALID,85.0,A,PASS
+STU088,Krishna Chauhan,CSE,3,Computer Organization and Architecture,,42.0,,100,2026-11-20,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU068,Gaurav Singh,IT,3,Discrete Mathematics,13.0,40.0,53.0,100,2026-11-18,VALID,53.0,D,PASS
+STU051,Ayush Singh,ME,3,Thermodynamics,28.0,66.0,94.0,100,2026-11-18,VALID,94.0,A+,PASS
+STU041,Mohit Pandey,ECE,5,Microprocessors and Microcontrollers,18.0,45.0,63.0,100,2026-11-18,VALID,63.0,C,PASS
+STU011,Rahul Chauhan,IT,3,Object Oriented Programming,16.0,28.0,44.0,100,2026-11-22,VALID,44.0,F,FAIL
+STU055,Pooja Mehta,ME,5,Machine Design,16.0,42.0,58.0,100,2026-11-18,VALID,58.0,D,PASS
+STU048,Sakshi Agarwal,ME,3,Materials Engineering,20.0,46.0,66.0,100,2026-11-20,VALID,66.0,C,PASS
+STU078,Riya Tiwari,IT,3,Discrete Mathematics,21.0,51.0,72.0,100,2026-11-18,VALID,72.0,B,PASS
+STU065,Khushi Agarwal,CSE,3,Python Programming,24.0,66.0,90.0,100,2026-11-22,VALID,90.0,A+,PASS
+STU027,Kavya Pandey,CSE,3,Discrete Mathematics,24.0,59.0,83.0,100,2026-11-18,VALID,83.0,A,PASS
+STU014,Riya Reddy,IT,5,Computer Networks,21.0,44.0,65.0,100,2026-11-18,VALID,65.0,C,PASS
+STU001,Arjun Patel,ECE,5,Microprocessors and Microcontrollers,20.0,30.0,50.0,100,2026-11-18,VALID,50.0,D,PASS
+STU104,Tanvi Singh,ECE,3,Digital System Design,9.0,14.0,23.0,100,2026-11-22,VALID,23.0,F,FAIL
+STU013,Khushi Rawat,ME,5,Machine Design,20.0,36.0,56.0,100,2026-11-18,VALID,56.0,D,PASS
+STU021,Krishna Patel,CSE,5,Database Management Systems,9.0,34.0,43.0,100,2026-11-16,VALID,43.0,F,FAIL
+STU052,Yash Sharma,CSE,3,Discrete Mathematics,22.0,51.0,73.0,100,2026-11-18,VALID,73.0,B,PASS
+STU009,Rahul Gupta,CSE,3,Computer Organization and Architecture,,,,100,2026-11-20,MISSING_MARKS,,INCOMPLETE,INCOMPLETE
+STU066,Deepak Sharma,ECE,5,Electromagnetic Field Theory,26.0,57.0,83.0,100,2026-11-22,VALID,83.0,A,PASS
+STU092,Ritika Gupta,ECE,5,Control Systems,27.0,70.0,97.0,100,2026-11-20,VALID,97.0,A+,PASS
+STU023,Aditya Malhotra,IT,3,Object Oriented Programming,22.0,57.0,79.0,100,2026-11-22,VALID,79.0,B,PASS
+STU085,Mohit Yadav,CSE,3,Python Programming,14.0,42.0,56.0,100,2026-11-22,VALID,56.0,D,PASS
+STU014,Riya Reddy,IT,5,Database Management Systems,21.0,43.0,64.0,100,2026-11-16,VALID,64.0,C,PASS
+STU087,Neha Pandey,CSE,5,Design and Analysis of Algorithms,19.0,33.0,52.0,100,2026-11-18,VALID,52.0,D,PASS
+STU067,Aadhya Pandey,ECE,3,Electronic Devices,9.0,20.0,29.0,100,2026-11-16,VALID,29.0,F,FAIL
+STU061,Sneha Tyagi,ECE,3,Signals and Systems,23.0,56.0,79.0,100,2026-11-18,VALID,79.0,B,PASS
+STU004,Arjun Mehta,CSE,3,Discrete Mathematics,13.0,34.0,47.0,100,2026-11-18,VALID,47.0,F,FAIL
+STU079,Saanvi Yadav,ME,3,Fluid Mechanics,19.0,-10.0,9.0,100,2026-11-22,INVALID_MARKS,,INVALID,INVALID
+STU023,Aditya Malhotra,IT,3,Data Structures,21.0,49.0,70.0,100,2026-11-16,VALID,70.0,B,PASS
+STU069,Diya Tiwari,CSE,5,Design and Analysis of Algorithms,18.0,54.0,72.0,100,2026-11-18,VALID,72.0,B,PASS
+STU042,Krishna Nair,CSE,3,Computer Organization and Architecture,19.0,46.0,65.0,100,2026-11-20,VALID,65.0,C,PASS
+STU083,Tanvi Yadav,ME,5,Heat and Mass Transfer,21.0,51.0,72.0,100,2026-11-16,VALID,72.0,B,PASS
+STU106,Yash Srivastava,CSE,3,Python Programming,17.0,58.0,75.0,100,2026-11-22,VALID,75.0,B,PASS
+STU034,Anjali Chauhan,CSE,5,Compiler Design,24.0,56.0,80.0,100,2026-11-20,VALID,80.0,A,PASS
+STU077,Gaurav Tyagi,CSE,5,Compiler Design,25.0,61.0,86.0,100,2026-11-20,VALID,86.0,A,PASS
+STU104,Tanvi Singh,ECE,3,Signals and Systems,9.0,24.0,33.0,100,2026-11-18,VALID,33.0,F,FAIL
+STU080,Aadhya Sharma,CSE,3,Python Programming,27.0,55.0,82.0,100,2026-11-22,VALID,82.0,A,PASS
+STU061,Sneha Tyagi,ECE,3,Digital System Design,19.0,46.0,65.0,100,2026-11-22,VALID,65.0,C,PASS
+STU014,Riya Reddy,IT,5,Software Engineering,15.0,32.0,47.0,100,2026-11-20,VALID,47.0,F,FAIL
+STU091,Deepak Chauhan,IT,5,Web Technology,19.0,45.0,64.0,100,2026-11-22,VALID,64.0,C,PASS
+STU013,Khushi Rawat,ME,5,Manufacturing Processes,19.0,55.0,74.0,100,2026-11-20,VALID,74.0,B,PASS
+STU044,Arjun Mishra,CSE,5,Compiler Design,17.0,41.0,58.0,100,2026-11-20,VALID,58.0,D,PASS
+STU048,Sakshi Agarwal,ME,3,Thermodynamics,15.0,42.0,57.0,100,2026-11-18,VALID,57.0,D,PASS
+STU047,Ayush Chauhan,IT,3,Object Oriented Programming,23.0,62.0,85.0,100,2026-11-22,VALID,85.0,A,PASS
+STU043,Nikhil Mehta,ME,3,Thermodynamics,20.0,42.0,62.0,100,2026-11-18,VALID,62.0,C,PASS
+STU015,Amit Pandey,CSE,3,Computer Organization and Architecture,15.0,43.0,58.0,100,2026-11-20,VALID,58.0,D,PASS
+STU013,Khushi Rawat,ME,5,Heat and Mass Transfer,24.0,54.0,78.0,100,2026-11-16,VALID,78.0,B,PASS
+STU087,Neha Pandey,CSE,5,Database Management Systems,20.0,50.0,70.0,100,2026-11-16,VALID,70.0,B,PASS
+STU064,Vikas Saxena,IT,3,Data Structures,18.0,47.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU006,Amit Malhotra,CSE,3,Discrete Mathematics,13.0,34.0,47.0,100,2026-11-18,VALID,47.0,F,FAIL
+STU079,Saanvi Yadav,ME,3,Thermodynamics,8.0,28.0,36.0,100,2026-11-18,VALID,36.0,F,FAIL
+STU041,Mohit Pandey,ECE,5,Analog Communication,19.0,44.0,63.0,100,2026-11-16,VALID,63.0,C,PASS
+STU070,Gaurav Nair,ECE,3,Electronic Devices,-4.0,47.0,43.0,100,2026-11-16,INVALID_MARKS,,INVALID,INVALID
+STU048,Sakshi Agarwal,ME,3,Fluid Mechanics,15.0,27.0,42.0,100,2026-11-22,VALID,42.0,F,FAIL
+STU097,Simran Malhotra,ECE,5,Microprocessors and Microcontrollers,17.0,34.0,51.0,100,2026-11-18,VALID,51.0,D,PASS
+STU074,Anjali Agarwal,CSE,3,Discrete Mathematics,21.0,56.0,77.0,100,2026-11-18,VALID,77.0,B,PASS
+STU086,Neha Mehta,CSE,3,Python Programming,15.0,45.0,60.0,100,2026-11-22,VALID,60.0,C,PASS
+STU065,Khushi Agarwal,CSE,3,Discrete Mathematics,28.0,68.0,96.0,100,2026-11-18,VALID,96.0,A+,PASS
+STU078,Riya Tiwari,IT,3,Data Structures,25.0,54.0,79.0,100,2026-11-16,VALID,79.0,B,PASS
+STU038,Harsh Pandey,CSE,3,Discrete Mathematics,20.0,31.0,51.0,100,2026-11-18,VALID,51.0,D,PASS
+STU033,Riya Mishra,ME,5,Manufacturing Processes,9.0,24.0,33.0,100,2026-11-20,VALID,33.0,F,FAIL
+STU038,Harsh Pandey,CSE,3,Python Programming,22.0,44.0,66.0,100,2026-11-22,VALID,66.0,C,PASS
+STU090,Harsh Rawat,CSE,5,Web Technology,11.0,30.0,41.0,100,2026-11-22,VALID,41.0,F,FAIL
+STU025,Harsh Patel,IT,3,Object Oriented Programming,12.0,29.0,41.0,100,2026-11-22,VALID,41.0,F,FAIL
+STU094,Aadhya Malhotra,CSE,3,Data Structures,16.0,49.0,65.0,100,2026-11-16,VALID,65.0,C,PASS
+STU022,Tanvi Chauhan,IT,3,Object Oriented Programming,21.0,48.0,69.0,100,2026-11-22,VALID,69.0,C,PASS
+STU083,Tanvi Yadav,ME,5,Manufacturing Processes,21.0,45.0,66.0,100,2026-11-20,VALID,66.0,C,PASS
+STU054,Khushi Tyagi,CSE,5,Compiler Design,19.0,42.0,61.0,100,2026-11-20,VALID,61.0,C,PASS
+STU031,Anjali Patel,CSE,5,Design and Analysis of Algorithms,15.0,36.0,51.0,100,2026-11-18,VALID,51.0,D,PASS
+STU006,Amit Malhotra,CSE,3,Data Structures,12.0,22.0,34.0,100,2026-11-16,VALID,34.0,F,FAIL
+STU048,Sakshi Agarwal,ME,3,Engineering Mechanics,18.0,35.0,53.0,100,2026-11-16,VALID,53.0,D,PASS
+STU018,Sakshi Verma,ME,5,Theory of Machines,34.0,48.0,82.0,100,2026-11-22,INVALID_MARKS,,INVALID,INVALID
+STU027,Kavya Pandey,CSE,3,Computer Organization and Architecture,25.0,59.0,84.0,100,2026-11-20,VALID,84.0,A,PASS
+STU068,Gaurav Singh,IT,3,Digital Electronics,14.0,27.0,41.0,100,2026-11-20,VALID,41.0,F,FAIL
+STU088,Krishna Chauhan,CSE,3,Data Structures,20.0,54.0,74.0,100,2026-11-16,VALID,74.0,B,PASS
+STU026,Simran Singh,IT,5,Software Engineering,25.0,54.0,79.0,100,2026-11-20,VALID,79.0,B,PASS

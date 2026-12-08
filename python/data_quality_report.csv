@@ -1,0 +1,56 @@
+Defect_ID,Student_ID,Subject,Issue,Action_Taken
+DQ-01,STU009,Computer Organization and Architecture,"Missing Internal_Marks, External_Marks",Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU030,Database Management Systems,"Missing Internal_Marks, External_Marks",Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU052,Python Programming,"Missing Internal_Marks, External_Marks",Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU054,Design and Analysis of Algorithms,Missing External_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU061,Electronic Devices,Missing Internal_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU082,Network Analysis,Missing Internal_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU082,Signals and Systems,Missing External_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU088,Computer Organization and Architecture,Missing Internal_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU090,Database Management Systems,Missing External_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-01,STU102,Web Technology,Missing Internal_Marks,Kept NaN (never converted to 0); graded INCOMPLETE; excluded from averages and rank
+DQ-02,STU036,,Exact duplicate attendance row,Removed duplicate row; kept first occurrence
+DQ-02,STU036,Database Management Systems,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-02,STU050,Computer Organization and Architecture,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-02,STU053,Database Management Systems,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-02,STU054,Web Technology,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-02,STU059,Theory of Machines,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-02,STU071,,Exact duplicate attendance row,Removed duplicate row; kept first occurrence
+DQ-02,STU097,Electromagnetic Field Theory,Exact duplicate marks row,Removed duplicate row; kept first occurrence
+DQ-03,STU009,,No attendance record found for student,Retained student via outer join; flagged Attendance_Flag=NO_ATTENDANCE
+DQ-03,STU011,,No attendance record found for student,Retained student via outer join; flagged Attendance_Flag=NO_ATTENDANCE
+DQ-03,STU012,,No attendance record found for student,Retained student via outer join; flagged Attendance_Flag=NO_ATTENDANCE
+DQ-03,STU013,,No attendance record found for student,Retained student via outer join; flagged Attendance_Flag=NO_ATTENDANCE
+DQ-03,STU014,,No attendance record found for student,Retained student via outer join; flagged Attendance_Flag=NO_ATTENDANCE
+DQ-04,STU018,Theory of Machines,"Out-of-range marks (Internal=34.0, External=48.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-04,STU058,Object Oriented Programming,"Out-of-range marks (Internal=22.0, External=92.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-04,STU066,Microprocessors and Microcontrollers,"Out-of-range marks (Internal=45.0, External=46.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-04,STU070,Electronic Devices,"Out-of-range marks (Internal=-4.0, External=47.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-04,STU079,Fluid Mechanics,"Out-of-range marks (Internal=19.0, External=-10.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-04,STU106,Discrete Mathematics,"Out-of-range marks (Internal=14.0, External=78.0)",Quarantined; graded INVALID; excluded from averages and rank
+DQ-05,STU003,,"Invalid attendance (Attended=80, Total=76, Pct=105.26)",Flagged INVALID; excluded from attendance KPIs
+DQ-05,STU005,,"Invalid attendance (Attended=85, Total=80, Pct=106.25)",Flagged INVALID; excluded from attendance KPIs
+DQ-05,STU007,,"Invalid attendance (Attended=80, Total=76, Pct=105.26)",Flagged INVALID; excluded from attendance KPIs
+DQ-06,STU008,,Attendance 73.75% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU020,,Attendance 73.61% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU021,,Attendance 66.25% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU022,,Attendance 73.68% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU023,,Attendance 73.68% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU024,,Attendance 63.64% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU025,,Attendance 67.11% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU046,,Attendance 62.50% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU053,,Attendance 72.50% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU060,,Attendance 73.75% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU067,,Attendance 69.44% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU072,,Attendance 70.45% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU075,,Attendance 62.50% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU090,,Attendance 68.75% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU104,,Attendance 73.61% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU109,,Attendance 60.53% (< 75.00%),Flagged Low_Attendance=True
+DQ-06,STU110,,Attendance 72.22% (< 75.00%),Flagged Low_Attendance=True
+DQ-07,STU004+STU006,ALL,Identical marks across all subjects in CSE Sem 3,Verified tied students receive identical DENSE_RANK()
+DQ-07,STU008+STU010,ALL,Identical marks across all subjects in CSE Sem 5,Verified tied students receive identical DENSE_RANK()
+DQ-08,STU107,,No examination record found for student,Retained student via outer join; flagged Exam_Flag=NO_EXAM_RECORD; excluded from rank
+DQ-08,STU108,,No examination record found for student,Retained student via outer join; flagged Exam_Flag=NO_EXAM_RECORD; excluded from rank
+DQ-08,STU109,,No examination record found for student,Retained student via outer join; flagged Exam_Flag=NO_EXAM_RECORD; excluded from rank
+DQ-08,STU110,,No examination record found for student,Retained student via outer join; flagged Exam_Flag=NO_EXAM_RECORD; excluded from rank
