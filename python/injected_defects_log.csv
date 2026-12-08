@@ -1,0 +1,60 @@
+Defect_ID,Student_ID,Subject,Description
+DQ-07,STU004+STU006,ALL,Identical marks in every subject (tied rank)
+DQ-07,STU008+STU010,ALL,Identical marks in every subject (tied rank)
+BOUNDARY,STU001,Analog Communication,Total set to exactly 90
+BOUNDARY,STU001,Microprocessors and Microcontrollers,Total set to exactly 50
+BOUNDARY,STU001,Control Systems,Total set to exactly 49
+BOUNDARY,STU002,,Attendance exactly 75.00%
+DQ-01,STU082,Network Analysis,Missing Internal_Marks
+DQ-01,STU090,Database Management Systems,Missing External_Marks
+DQ-01,STU030,Database Management Systems,"Missing Internal_Marks, External_Marks"
+DQ-01,STU088,Computer Organization and Architecture,Missing Internal_Marks
+DQ-01,STU054,Design and Analysis of Algorithms,Missing External_Marks
+DQ-01,STU009,Computer Organization and Architecture,"Missing Internal_Marks, External_Marks"
+DQ-01,STU102,Web Technology,Missing Internal_Marks
+DQ-01,STU082,Signals and Systems,Missing External_Marks
+DQ-01,STU052,Python Programming,"Missing Internal_Marks, External_Marks"
+DQ-01,STU061,Electronic Devices,Missing Internal_Marks
+DQ-04,STU070,Electronic Devices,Internal_Marks = -4.0 (out of range)
+DQ-04,STU018,Theory of Machines,Internal_Marks = 34.0 (out of range)
+DQ-04,STU106,Discrete Mathematics,External_Marks = 78.0 (out of range)
+DQ-04,STU079,Fluid Mechanics,External_Marks = -10.0 (out of range)
+DQ-04,STU066,Microprocessors and Microcontrollers,Internal_Marks = 45.0 (out of range)
+DQ-04,STU058,Object Oriented Programming,External_Marks = 92.0 (out of range)
+DQ-02,STU054,Web Technology,Exact duplicate marks row
+DQ-02,STU053,Database Management Systems,Exact duplicate marks row
+DQ-02,STU097,Electromagnetic Field Theory,Exact duplicate marks row
+DQ-02,STU036,Database Management Systems,Exact duplicate marks row
+DQ-02,STU059,Theory of Machines,Exact duplicate marks row
+DQ-02,STU050,Computer Organization and Architecture,Exact duplicate marks row
+DQ-05,STU003,,Classes_Attended > Total_Classes
+DQ-05,STU005,,Classes_Attended > Total_Classes
+DQ-05,STU007,,Classes_Attended > Total_Classes
+DQ-03,STU009,,No attendance record
+DQ-03,STU011,,No attendance record
+DQ-03,STU012,,No attendance record
+DQ-03,STU013,,No attendance record
+DQ-03,STU014,,No attendance record
+DQ-02,STU036,,Exact duplicate attendance row
+DQ-02,STU071,,Exact duplicate attendance row
+DQ-06,STU008,,Attendance below 75%
+DQ-06,STU020,,Attendance below 75%
+DQ-06,STU021,,Attendance below 75%
+DQ-06,STU022,,Attendance below 75%
+DQ-06,STU023,,Attendance below 75%
+DQ-06,STU024,,Attendance below 75%
+DQ-06,STU025,,Attendance below 75%
+DQ-06,STU046,,Attendance below 75%
+DQ-06,STU053,,Attendance below 75%
+DQ-06,STU060,,Attendance below 75%
+DQ-06,STU067,,Attendance below 75%
+DQ-06,STU072,,Attendance below 75%
+DQ-06,STU075,,Attendance below 75%
+DQ-06,STU090,,Attendance below 75%
+DQ-06,STU104,,Attendance below 75%
+DQ-06,STU109,,Attendance below 75%
+DQ-06,STU110,,Attendance below 75%
+DQ-08,STU107,,No examination record
+DQ-08,STU108,,No examination record
+DQ-08,STU109,,No examination record
+DQ-08,STU110,,No examination record

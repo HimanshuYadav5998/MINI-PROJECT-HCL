@@ -1,0 +1,431 @@
+Student_ID,Student_Name,Department,Semester,Subject,Internal_Marks,External_Marks,Total_Marks,Maximum_Marks,Examination_Date
+STU106,Yash Srivastava,CSE,3,Computer Organization and Architecture,15.0,29.0,44.0,100,2026-11-20
+STU019,Kunal Nair,IT,5,Web Technology,20.0,57.0,77.0,100,2026-11-22
+STU045,Simran Nair,CSE,5,Design and Analysis of Algorithms,27.0,59.0,86.0,100,2026-11-18
+STU008,Tanvi Reddy,CSE,5,Compiler Design,14.0,22.0,36.0,100,2026-11-20
+STU091,Deepak Chauhan,IT,5,Computer Networks,19.0,38.0,57.0,100,2026-11-18
+STU096,Pooja Agarwal,ECE,3,Electronic Devices,22.0,46.0,68.0,100,2026-11-16
+STU039,Aadhya Kumar,ECE,3,Digital System Design,26.0,55.0,81.0,100,2026-11-22
+STU039,Aadhya Kumar,ECE,3,Electronic Devices,27.0,56.0,83.0,100,2026-11-16
+STU042,Krishna Nair,CSE,3,Discrete Mathematics,20.0,49.0,69.0,100,2026-11-18
+STU044,Arjun Mishra,CSE,5,Web Technology,14.0,39.0,53.0,100,2026-11-22
+STU104,Tanvi Singh,ECE,3,Electronic Devices,11.0,15.0,26.0,100,2026-11-16
+STU018,Sakshi Verma,ME,5,Manufacturing Processes,19.0,43.0,62.0,100,2026-11-20
+STU050,Nikhil Yadav,CSE,3,Data Structures,16.0,45.0,61.0,100,2026-11-16
+STU084,Anjali Jain,IT,3,Data Structures,17.0,45.0,62.0,100,2026-11-16
+STU010,Ayush Pandey,CSE,5,Web Technology,15.0,20.0,35.0,100,2026-11-22
+STU036,Khushi Singh,CSE,5,Design and Analysis of Algorithms,23.0,51.0,74.0,100,2026-11-18
+STU068,Gaurav Singh,IT,3,Object Oriented Programming,21.0,52.0,73.0,100,2026-11-22
+STU019,Kunal Nair,IT,5,Database Management Systems,22.0,49.0,71.0,100,2026-11-16
+STU003,Sneha Nair,ECE,5,Microprocessors and Microcontrollers,15.0,30.0,45.0,100,2026-11-18
+STU070,Gaurav Nair,ECE,3,Network Analysis,22.0,52.0,74.0,100,2026-11-20
+STU072,Yash Verma,ME,5,Heat and Mass Transfer,10.0,15.0,25.0,100,2026-11-16
+STU073,Kunal Agarwal,CSE,5,Design and Analysis of Algorithms,15.0,47.0,62.0,100,2026-11-18
+STU098,Ananya Patel,CSE,5,Database Management Systems,27.0,61.0,88.0,100,2026-11-16
+STU014,Riya Reddy,IT,5,Web Technology,18.0,34.0,52.0,100,2026-11-22
+STU036,Khushi Singh,CSE,5,Database Management Systems,25.0,63.0,88.0,100,2026-11-16
+STU049,Kabir Tyagi,ME,5,Manufacturing Processes,23.0,57.0,80.0,100,2026-11-20
+STU037,Pooja Gupta,ECE,3,Signals and Systems,27.0,64.0,91.0,100,2026-11-18
+STU098,Ananya Patel,CSE,5,Design and Analysis of Algorithms,23.0,53.0,76.0,100,2026-11-18
+STU062,Kunal Srivastava,ME,5,Machine Design,14.0,29.0,43.0,100,2026-11-18
+STU067,Aadhya Pandey,ECE,3,Signals and Systems,6.0,14.0,20.0,100,2026-11-18
+STU032,Kavya Malhotra,ME,5,Manufacturing Processes,15.0,35.0,50.0,100,2026-11-20
+STU064,Vikas Saxena,IT,3,Discrete Mathematics,23.0,44.0,67.0,100,2026-11-18
+STU076,Rahul Reddy,CSE,3,Computer Organization and Architecture,23.0,53.0,76.0,100,2026-11-20
+STU024,Sneha Joshi,ME,5,Machine Design,16.0,31.0,47.0,100,2026-11-18
+STU053,Khushi Reddy,IT,5,Database Management Systems,10.0,23.0,33.0,100,2026-11-16
+STU020,Diya Rawat,ECE,3,Signals and Systems,7.0,14.0,21.0,100,2026-11-18
+STU053,Khushi Reddy,IT,5,Database Management Systems,10.0,23.0,33.0,100,2026-11-16
+STU089,Kabir Agarwal,ECE,3,Network Analysis,23.0,49.0,72.0,100,2026-11-20
+STU081,Sai Gupta,CSE,5,Database Management Systems,28.0,69.0,97.0,100,2026-11-16
+STU097,Simran Malhotra,ECE,5,Electromagnetic Field Theory,22.0,39.0,61.0,100,2026-11-22
+STU056,Diya Patel,CSE,5,Database Management Systems,10.0,23.0,33.0,100,2026-11-16
+STU038,Harsh Pandey,CSE,3,Data Structures,23.0,51.0,74.0,100,2026-11-16
+STU020,Diya Rawat,ECE,3,Network Analysis,9.0,24.0,33.0,100,2026-11-20
+STU019,Kunal Nair,IT,5,Computer Networks,26.0,56.0,82.0,100,2026-11-18
+STU009,Rahul Gupta,CSE,3,Discrete Mathematics,25.0,49.0,74.0,100,2026-11-18
+STU030,Muskan Tyagi,IT,5,Database Management Systems,,,,100,2026-11-16
+STU075,Reyansh Saxena,ME,3,Thermodynamics,8.0,27.0,35.0,100,2026-11-18
+STU020,Diya Rawat,ECE,3,Electronic Devices,10.0,15.0,25.0,100,2026-11-16
+STU095,Kavya Joshi,ME,5,Heat and Mass Transfer,17.0,36.0,53.0,100,2026-11-16
+STU095,Kavya Joshi,ME,5,Machine Design,20.0,47.0,67.0,100,2026-11-18
+STU004,Arjun Mehta,CSE,3,Python Programming,13.0,31.0,44.0,100,2026-11-22
+STU103,Reyansh Pandey,IT,5,Software Engineering,19.0,43.0,62.0,100,2026-11-20
+STU050,Nikhil Yadav,CSE,3,Computer Organization and Architecture,23.0,49.0,72.0,100,2026-11-20
+STU001,Arjun Patel,ECE,5,Analog Communication,27.0,63.0,90.0,100,2026-11-16
+STU005,Rohan Gupta,IT,5,Web Technology,21.0,48.0,69.0,100,2026-11-22
+STU069,Diya Tiwari,CSE,5,Web Technology,17.0,43.0,60.0,100,2026-11-22
+STU071,Vivaan Kumar,CSE,5,Web Technology,26.0,56.0,82.0,100,2026-11-22
+STU015,Amit Pandey,CSE,3,Data Structures,15.0,32.0,47.0,100,2026-11-16
+STU044,Arjun Mishra,CSE,5,Database Management Systems,12.0,32.0,44.0,100,2026-11-16
+STU021,Krishna Patel,CSE,5,Compiler Design,17.0,46.0,63.0,100,2026-11-20
+STU049,Kabir Tyagi,ME,5,Heat and Mass Transfer,22.0,56.0,78.0,100,2026-11-16
+STU075,Reyansh Saxena,ME,3,Fluid Mechanics,15.0,33.0,48.0,100,2026-11-22
+STU020,Diya Rawat,ECE,3,Digital System Design,10.0,24.0,34.0,100,2026-11-22
+STU023,Aditya Malhotra,IT,3,Digital Electronics,19.0,46.0,65.0,100,2026-11-20
+STU092,Ritika Gupta,ECE,5,Microprocessors and Microcontrollers,25.0,59.0,84.0,100,2026-11-18
+STU007,Muskan Patel,IT,3,Discrete Mathematics,20.0,38.0,58.0,100,2026-11-18
+STU099,Ananya Mehta,CSE,5,Database Management Systems,19.0,54.0,73.0,100,2026-11-16
+STU046,Sneha Reddy,IT,5,Computer Networks,15.0,33.0,48.0,100,2026-11-18
+STU045,Simran Nair,CSE,5,Database Management Systems,18.0,42.0,60.0,100,2026-11-16
+STU011,Rahul Chauhan,IT,3,Digital Electronics,14.0,34.0,48.0,100,2026-11-20
+STU047,Ayush Chauhan,IT,3,Data Structures,20.0,48.0,68.0,100,2026-11-16
+STU105,Tanvi Mishra,ME,3,Materials Engineering,23.0,61.0,84.0,100,2026-11-20
+STU027,Kavya Pandey,CSE,3,Data Structures,24.0,60.0,84.0,100,2026-11-16
+STU096,Pooja Agarwal,ECE,3,Signals and Systems,20.0,58.0,78.0,100,2026-11-18
+STU106,Yash Srivastava,CSE,3,Discrete Mathematics,14.0,78.0,92.0,100,2026-11-18
+STU070,Gaurav Nair,ECE,3,Signals and Systems,18.0,44.0,62.0,100,2026-11-18
+STU006,Amit Malhotra,CSE,3,Computer Organization and Architecture,9.0,25.0,34.0,100,2026-11-20
+STU012,Ishaan Bansal,CSE,5,Compiler Design,14.0,39.0,53.0,100,2026-11-20
+STU072,Yash Verma,ME,5,Machine Design,13.0,27.0,40.0,100,2026-11-18
+STU029,Amit Yadav,IT,3,Discrete Mathematics,29.0,60.0,89.0,100,2026-11-18
+STU024,Sneha Joshi,ME,5,Manufacturing Processes,15.0,44.0,59.0,100,2026-11-20
+STU095,Kavya Joshi,ME,5,Theory of Machines,19.0,56.0,75.0,100,2026-11-22
+STU015,Amit Pandey,CSE,3,Discrete Mathematics,14.0,31.0,45.0,100,2026-11-18
+STU032,Kavya Malhotra,ME,5,Heat and Mass Transfer,14.0,40.0,54.0,100,2026-11-16
+STU007,Muskan Patel,IT,3,Data Structures,18.0,44.0,62.0,100,2026-11-16
+STU005,Rohan Gupta,IT,5,Computer Networks,25.0,60.0,85.0,100,2026-11-18
+STU017,Arjun Saxena,CSE,5,Compiler Design,12.0,26.0,38.0,100,2026-11-20
+STU034,Anjali Chauhan,CSE,5,Database Management Systems,24.0,50.0,74.0,100,2026-11-16
+STU102,Arjun Gupta,CSE,5,Web Technology,,54.0,,100,2026-11-22
+STU008,Tanvi Reddy,CSE,5,Web Technology,15.0,20.0,35.0,100,2026-11-22
+STU022,Tanvi Chauhan,IT,3,Data Structures,18.0,38.0,56.0,100,2026-11-16
+STU074,Anjali Agarwal,CSE,3,Computer Organization and Architecture,19.0,52.0,71.0,100,2026-11-20
+STU043,Nikhil Mehta,ME,3,Engineering Mechanics,18.0,40.0,58.0,100,2026-11-16
+STU058,Rahul Srivastava,IT,3,Data Structures,19.0,43.0,62.0,100,2026-11-16
+STU105,Tanvi Mishra,ME,3,Engineering Mechanics,24.0,54.0,78.0,100,2026-11-16
+STU072,Yash Verma,ME,5,Theory of Machines,9.0,26.0,35.0,100,2026-11-22
+STU084,Anjali Jain,IT,3,Discrete Mathematics,18.0,34.0,52.0,100,2026-11-18
+STU082,Simran Mehta,ECE,3,Electronic Devices,21.0,44.0,65.0,100,2026-11-16
+STU002,Shivam Pandey,IT,3,Discrete Mathematics,20.0,46.0,66.0,100,2026-11-18
+STU012,Ishaan Bansal,CSE,5,Design and Analysis of Algorithms,12.0,27.0,39.0,100,2026-11-18
+STU055,Pooja Mehta,ME,5,Manufacturing Processes,14.0,37.0,51.0,100,2026-11-20
+STU084,Anjali Jain,IT,3,Object Oriented Programming,20.0,49.0,69.0,100,2026-11-22
+STU093,Aadhya Gupta,IT,5,Web Technology,15.0,36.0,51.0,100,2026-11-22
+STU089,Kabir Agarwal,ECE,3,Electronic Devices,20.0,45.0,65.0,100,2026-11-16
+STU005,Rohan Gupta,IT,5,Database Management Systems,22.0,59.0,81.0,100,2026-11-16
+STU100,Khushi Pandey,ME,5,Manufacturing Processes,19.0,40.0,59.0,100,2026-11-20
+STU033,Riya Mishra,ME,5,Theory of Machines,15.0,38.0,53.0,100,2026-11-22
+STU077,Gaurav Tyagi,CSE,5,Web Technology,19.0,44.0,63.0,100,2026-11-22
+STU001,Arjun Patel,ECE,5,Electromagnetic Field Theory,26.0,64.0,90.0,100,2026-11-22
+STU005,Rohan Gupta,IT,5,Software Engineering,27.0,55.0,82.0,100,2026-11-20
+STU096,Pooja Agarwal,ECE,3,Network Analysis,20.0,45.0,65.0,100,2026-11-20
+STU016,Pooja Kumar,IT,3,Data Structures,18.0,48.0,66.0,100,2026-11-16
+STU092,Ritika Gupta,ECE,5,Electromagnetic Field Theory,24.0,61.0,85.0,100,2026-11-22
+STU101,Muskan Agarwal,IT,5,Computer Networks,19.0,33.0,52.0,100,2026-11-18
+STU016,Pooja Kumar,IT,3,Object Oriented Programming,20.0,47.0,67.0,100,2026-11-22
+STU028,Neha Verma,CSE,3,Computer Organization and Architecture,11.0,36.0,47.0,100,2026-11-20
+STU069,Diya Tiwari,CSE,5,Database Management Systems,24.0,48.0,72.0,100,2026-11-16
+STU050,Nikhil Yadav,CSE,3,Python Programming,26.0,57.0,83.0,100,2026-11-22
+STU008,Tanvi Reddy,CSE,5,Design and Analysis of Algorithms,14.0,32.0,46.0,100,2026-11-18
+STU081,Sai Gupta,CSE,5,Compiler Design,26.0,55.0,81.0,100,2026-11-20
+STU051,Ayush Singh,ME,3,Fluid Mechanics,26.0,60.0,86.0,100,2026-11-22
+STU053,Khushi Reddy,IT,5,Computer Networks,14.0,26.0,40.0,100,2026-11-18
+STU007,Muskan Patel,IT,3,Digital Electronics,26.0,55.0,81.0,100,2026-11-20
+STU002,Shivam Pandey,IT,3,Object Oriented Programming,21.0,48.0,69.0,100,2026-11-22
+STU102,Arjun Gupta,CSE,5,Compiler Design,27.0,68.0,95.0,100,2026-11-20
+STU098,Ananya Patel,CSE,5,Web Technology,21.0,50.0,71.0,100,2026-11-22
+STU028,Neha Verma,CSE,3,Data Structures,7.0,14.0,21.0,100,2026-11-16
+STU026,Simran Singh,IT,5,Computer Networks,19.0,45.0,64.0,100,2026-11-18
+STU100,Khushi Pandey,ME,5,Theory of Machines,23.0,66.0,89.0,100,2026-11-22
+STU101,Muskan Agarwal,IT,5,Software Engineering,24.0,46.0,70.0,100,2026-11-20
+STU030,Muskan Tyagi,IT,5,Software Engineering,20.0,49.0,69.0,100,2026-11-20
+STU029,Amit Yadav,IT,3,Digital Electronics,27.0,70.0,97.0,100,2026-11-20
+STU035,Arjun Pandey,IT,5,Computer Networks,17.0,45.0,62.0,100,2026-11-18
+STU080,Aadhya Sharma,CSE,3,Computer Organization and Architecture,23.0,62.0,85.0,100,2026-11-20
+STU072,Yash Verma,ME,5,Manufacturing Processes,8.0,19.0,27.0,100,2026-11-20
+STU040,Vikas Tyagi,ECE,3,Signals and Systems,21.0,51.0,72.0,100,2026-11-18
+STU096,Pooja Agarwal,ECE,3,Digital System Design,25.0,55.0,80.0,100,2026-11-22
+STU095,Kavya Joshi,ME,5,Manufacturing Processes,20.0,48.0,68.0,100,2026-11-20
+STU103,Reyansh Pandey,IT,5,Web Technology,18.0,36.0,54.0,100,2026-11-22
+STU039,Aadhya Kumar,ECE,3,Signals and Systems,30.0,70.0,100.0,100,2026-11-18
+STU046,Sneha Reddy,IT,5,Database Management Systems,15.0,27.0,42.0,100,2026-11-16
+STU028,Neha Verma,CSE,3,Discrete Mathematics,12.0,28.0,40.0,100,2026-11-18
+STU094,Aadhya Malhotra,CSE,3,Computer Organization and Architecture,18.0,45.0,63.0,100,2026-11-20
+STU049,Kabir Tyagi,ME,5,Theory of Machines,23.0,52.0,75.0,100,2026-11-22
+STU089,Kabir Agarwal,ECE,3,Digital System Design,20.0,47.0,67.0,100,2026-11-22
+STU102,Arjun Gupta,CSE,5,Design and Analysis of Algorithms,27.0,68.0,95.0,100,2026-11-18
+STU021,Krishna Patel,CSE,5,Web Technology,16.0,35.0,51.0,100,2026-11-22
+STU062,Kunal Srivastava,ME,5,Theory of Machines,19.0,35.0,54.0,100,2026-11-22
+STU053,Khushi Reddy,IT,5,Software Engineering,8.0,22.0,30.0,100,2026-11-20
+STU019,Kunal Nair,IT,5,Software Engineering,26.0,46.0,72.0,100,2026-11-20
+STU052,Yash Sharma,CSE,3,Data Structures,25.0,53.0,78.0,100,2026-11-16
+STU039,Aadhya Kumar,ECE,3,Network Analysis,30.0,65.0,95.0,100,2026-11-20
+STU030,Muskan Tyagi,IT,5,Web Technology,19.0,45.0,64.0,100,2026-11-22
+STU057,Vikas Pandey,CSE,5,Web Technology,24.0,64.0,88.0,100,2026-11-22
+STU064,Vikas Saxena,IT,3,Object Oriented Programming,19.0,44.0,63.0,100,2026-11-22
+STU086,Neha Mehta,CSE,3,Computer Organization and Architecture,19.0,46.0,65.0,100,2026-11-20
+STU060,Kabir Gupta,ME,3,Materials Engineering,12.0,19.0,31.0,100,2026-11-20
+STU091,Deepak Chauhan,IT,5,Database Management Systems,14.0,37.0,51.0,100,2026-11-16
+STU054,Khushi Tyagi,CSE,5,Web Technology,17.0,44.0,61.0,100,2026-11-22
+STU044,Arjun Mishra,CSE,5,Design and Analysis of Algorithms,15.0,39.0,54.0,100,2026-11-18
+STU105,Tanvi Mishra,ME,3,Fluid Mechanics,29.0,70.0,99.0,100,2026-11-22
+STU088,Krishna Chauhan,CSE,3,Discrete Mathematics,17.0,41.0,58.0,100,2026-11-18
+STU010,Ayush Pandey,CSE,5,Database Management Systems,9.0,28.0,37.0,100,2026-11-16
+STU035,Arjun Pandey,IT,5,Web Technology,25.0,56.0,81.0,100,2026-11-22
+STU079,Saanvi Yadav,ME,3,Materials Engineering,15.0,27.0,42.0,100,2026-11-20
+STU087,Neha Pandey,CSE,5,Compiler Design,17.0,42.0,59.0,100,2026-11-20
+STU068,Gaurav Singh,IT,3,Data Structures,22.0,48.0,70.0,100,2026-11-16
+STU058,Rahul Srivastava,IT,3,Object Oriented Programming,22.0,92.0,114.0,100,2026-11-22
+STU015,Amit Pandey,CSE,3,Python Programming,22.0,46.0,68.0,100,2026-11-22
+STU028,Neha Verma,CSE,3,Python Programming,14.0,34.0,48.0,100,2026-11-22
+STU080,Aadhya Sharma,CSE,3,Data Structures,30.0,65.0,95.0,100,2026-11-16
+STU080,Aadhya Sharma,CSE,3,Discrete Mathematics,22.0,55.0,77.0,100,2026-11-18
+STU002,Shivam Pandey,IT,3,Digital Electronics,19.0,52.0,71.0,100,2026-11-20
+STU078,Riya Tiwari,IT,3,Digital Electronics,24.0,53.0,77.0,100,2026-11-20
+STU075,Reyansh Saxena,ME,3,Engineering Mechanics,12.0,32.0,44.0,100,2026-11-16
+STU040,Vikas Tyagi,ECE,3,Network Analysis,23.0,47.0,70.0,100,2026-11-20
+STU038,Harsh Pandey,CSE,3,Computer Organization and Architecture,15.0,40.0,55.0,100,2026-11-20
+STU003,Sneha Nair,ECE,5,Control Systems,16.0,31.0,47.0,100,2026-11-20
+STU057,Vikas Pandey,CSE,5,Design and Analysis of Algorithms,22.0,45.0,67.0,100,2026-11-18
+STU026,Simran Singh,IT,5,Web Technology,17.0,43.0,60.0,100,2026-11-22
+STU021,Krishna Patel,CSE,5,Design and Analysis of Algorithms,17.0,34.0,51.0,100,2026-11-18
+STU062,Kunal Srivastava,ME,5,Heat and Mass Transfer,11.0,24.0,35.0,100,2026-11-16
+STU089,Kabir Agarwal,ECE,3,Signals and Systems,27.0,58.0,85.0,100,2026-11-18
+STU042,Krishna Nair,CSE,3,Python Programming,19.0,42.0,61.0,100,2026-11-22
+STU102,Arjun Gupta,CSE,5,Database Management Systems,24.0,68.0,92.0,100,2026-11-16
+STU086,Neha Mehta,CSE,3,Data Structures,15.0,35.0,50.0,100,2026-11-16
+STU063,Vikas Rawat,ME,3,Materials Engineering,13.0,40.0,53.0,100,2026-11-20
+STU049,Kabir Tyagi,ME,5,Machine Design,28.0,70.0,98.0,100,2026-11-18
+STU090,Harsh Rawat,CSE,5,Compiler Design,14.0,25.0,39.0,100,2026-11-20
+STU023,Aditya Malhotra,IT,3,Discrete Mathematics,15.0,32.0,47.0,100,2026-11-18
+STU056,Diya Patel,CSE,5,Compiler Design,14.0,48.0,62.0,100,2026-11-20
+STU041,Mohit Pandey,ECE,5,Electromagnetic Field Theory,21.0,48.0,69.0,100,2026-11-22
+STU053,Khushi Reddy,IT,5,Web Technology,10.0,33.0,43.0,100,2026-11-22
+STU037,Pooja Gupta,ECE,3,Digital System Design,25.0,62.0,87.0,100,2026-11-22
+STU001,Arjun Patel,ECE,5,Control Systems,19.0,30.0,49.0,100,2026-11-20
+STU024,Sneha Joshi,ME,5,Heat and Mass Transfer,15.0,30.0,45.0,100,2026-11-16
+STU018,Sakshi Verma,ME,5,Machine Design,16.0,42.0,58.0,100,2026-11-18
+STU063,Vikas Rawat,ME,3,Engineering Mechanics,18.0,50.0,68.0,100,2026-11-16
+STU031,Anjali Patel,CSE,5,Web Technology,17.0,40.0,57.0,100,2026-11-22
+STU025,Harsh Patel,IT,3,Data Structures,10.0,19.0,29.0,100,2026-11-16
+STU036,Khushi Singh,CSE,5,Web Technology,25.0,60.0,85.0,100,2026-11-22
+STU083,Tanvi Yadav,ME,5,Theory of Machines,19.0,41.0,60.0,100,2026-11-22
+STU063,Vikas Rawat,ME,3,Thermodynamics,15.0,28.0,43.0,100,2026-11-18
+STU025,Harsh Patel,IT,3,Discrete Mathematics,9.0,18.0,27.0,100,2026-11-18
+STU094,Aadhya Malhotra,CSE,3,Python Programming,19.0,49.0,68.0,100,2026-11-22
+STU018,Sakshi Verma,ME,5,Heat and Mass Transfer,17.0,44.0,61.0,100,2026-11-16
+STU006,Amit Malhotra,CSE,3,Python Programming,13.0,31.0,44.0,100,2026-11-22
+STU010,Ayush Pandey,CSE,5,Design and Analysis of Algorithms,14.0,32.0,46.0,100,2026-11-18
+STU037,Pooja Gupta,ECE,3,Electronic Devices,24.0,59.0,83.0,100,2026-11-16
+STU031,Anjali Patel,CSE,5,Compiler Design,18.0,33.0,51.0,100,2026-11-20
+STU059,Vivaan Yadav,ME,5,Manufacturing Processes,13.0,34.0,47.0,100,2026-11-20
+STU051,Ayush Singh,ME,3,Materials Engineering,25.0,48.0,73.0,100,2026-11-20
+STU046,Sneha Reddy,IT,5,Software Engineering,9.0,22.0,31.0,100,2026-11-20
+STU017,Arjun Saxena,CSE,5,Web Technology,19.0,40.0,59.0,100,2026-11-22
+STU105,Tanvi Mishra,ME,3,Thermodynamics,26.0,60.0,86.0,100,2026-11-18
+STU066,Deepak Sharma,ECE,5,Microprocessors and Microcontrollers,45.0,46.0,91.0,100,2026-11-18
+STU085,Mohit Yadav,CSE,3,Computer Organization and Architecture,14.0,30.0,44.0,100,2026-11-20
+STU076,Rahul Reddy,CSE,3,Discrete Mathematics,22.0,50.0,72.0,100,2026-11-18
+STU088,Krishna Chauhan,CSE,3,Python Programming,18.0,41.0,59.0,100,2026-11-22
+STU086,Neha Mehta,CSE,3,Discrete Mathematics,12.0,28.0,40.0,100,2026-11-18
+STU058,Rahul Srivastava,IT,3,Discrete Mathematics,17.0,42.0,59.0,100,2026-11-18
+STU032,Kavya Malhotra,ME,5,Machine Design,12.0,26.0,38.0,100,2026-11-18
+STU037,Pooja Gupta,ECE,3,Network Analysis,20.0,52.0,72.0,100,2026-11-20
+STU083,Tanvi Yadav,ME,5,Machine Design,19.0,36.0,55.0,100,2026-11-18
+STU066,Deepak Sharma,ECE,5,Control Systems,23.0,47.0,70.0,100,2026-11-20
+STU056,Diya Patel,CSE,5,Web Technology,21.0,48.0,69.0,100,2026-11-22
+STU022,Tanvi Chauhan,IT,3,Digital Electronics,18.0,41.0,59.0,100,2026-11-20
+STU091,Deepak Chauhan,IT,5,Software Engineering,15.0,30.0,45.0,100,2026-11-20
+STU055,Pooja Mehta,ME,5,Theory of Machines,14.0,40.0,54.0,100,2026-11-22
+STU060,Kabir Gupta,ME,3,Fluid Mechanics,8.0,15.0,23.0,100,2026-11-22
+STU098,Ananya Patel,CSE,5,Compiler Design,24.0,57.0,81.0,100,2026-11-20
+STU101,Muskan Agarwal,IT,5,Database Management Systems,17.0,33.0,50.0,100,2026-11-16
+STU071,Vivaan Kumar,CSE,5,Database Management Systems,30.0,70.0,100.0,100,2026-11-16
+STU082,Simran Mehta,ECE,3,Signals and Systems,14.0,,,100,2026-11-18
+STU046,Sneha Reddy,IT,5,Web Technology,12.0,33.0,45.0,100,2026-11-22
+STU060,Kabir Gupta,ME,3,Thermodynamics,16.0,32.0,48.0,100,2026-11-18
+STU077,Gaurav Tyagi,CSE,5,Design and Analysis of Algorithms,24.0,47.0,71.0,100,2026-11-18
+STU062,Kunal Srivastava,ME,5,Manufacturing Processes,15.0,35.0,50.0,100,2026-11-20
+STU077,Gaurav Tyagi,CSE,5,Database Management Systems,22.0,35.0,57.0,100,2026-11-16
+STU033,Riya Mishra,ME,5,Machine Design,20.0,40.0,60.0,100,2026-11-18
+STU010,Ayush Pandey,CSE,5,Compiler Design,14.0,22.0,36.0,100,2026-11-20
+STU003,Sneha Nair,ECE,5,Electromagnetic Field Theory,11.0,29.0,40.0,100,2026-11-22
+STU073,Kunal Agarwal,CSE,5,Web Technology,19.0,34.0,53.0,100,2026-11-22
+STU047,Ayush Chauhan,IT,3,Discrete Mathematics,26.0,70.0,96.0,100,2026-11-18
+STU078,Riya Tiwari,IT,3,Object Oriented Programming,19.0,38.0,57.0,100,2026-11-22
+STU069,Diya Tiwari,CSE,5,Compiler Design,17.0,42.0,59.0,100,2026-11-20
+STU029,Amit Yadav,IT,3,Data Structures,20.0,49.0,69.0,100,2026-11-16
+STU045,Simran Nair,CSE,5,Web Technology,24.0,50.0,74.0,100,2026-11-22
+STU093,Aadhya Gupta,IT,5,Computer Networks,19.0,44.0,63.0,100,2026-11-18
+STU079,Saanvi Yadav,ME,3,Engineering Mechanics,16.0,36.0,52.0,100,2026-11-16
+STU073,Kunal Agarwal,CSE,5,Compiler Design,20.0,37.0,57.0,100,2026-11-20
+STU071,Vivaan Kumar,CSE,5,Design and Analysis of Algorithms,27.0,60.0,87.0,100,2026-11-18
+STU030,Muskan Tyagi,IT,5,Computer Networks,20.0,45.0,65.0,100,2026-11-18
+STU100,Khushi Pandey,ME,5,Machine Design,24.0,49.0,73.0,100,2026-11-18
+STU075,Reyansh Saxena,ME,3,Materials Engineering,10.0,13.0,23.0,100,2026-11-20
+STU104,Tanvi Singh,ECE,3,Network Analysis,12.0,25.0,37.0,100,2026-11-20
+STU092,Ritika Gupta,ECE,5,Analog Communication,21.0,53.0,74.0,100,2026-11-16
+STU059,Vivaan Yadav,ME,5,Machine Design,17.0,29.0,46.0,100,2026-11-18
+STU067,Aadhya Pandey,ECE,3,Network Analysis,6.0,7.0,13.0,100,2026-11-20
+STU042,Krishna Nair,CSE,3,Data Structures,22.0,54.0,76.0,100,2026-11-16
+STU035,Arjun Pandey,IT,5,Database Management Systems,18.0,47.0,65.0,100,2026-11-16
+STU050,Nikhil Yadav,CSE,3,Discrete Mathematics,19.0,47.0,66.0,100,2026-11-18
+STU065,Khushi Agarwal,CSE,3,Computer Organization and Architecture,25.0,53.0,78.0,100,2026-11-20
+STU059,Vivaan Yadav,ME,5,Heat and Mass Transfer,23.0,42.0,65.0,100,2026-11-16
+STU029,Amit Yadav,IT,3,Object Oriented Programming,23.0,56.0,79.0,100,2026-11-22
+STU031,Anjali Patel,CSE,5,Database Management Systems,15.0,28.0,43.0,100,2026-11-16
+STU057,Vikas Pandey,CSE,5,Database Management Systems,19.0,51.0,70.0,100,2026-11-16
+STU087,Neha Pandey,CSE,5,Web Technology,21.0,55.0,76.0,100,2026-11-22
+STU081,Sai Gupta,CSE,5,Web Technology,19.0,41.0,60.0,100,2026-11-22
+STU032,Kavya Malhotra,ME,5,Theory of Machines,15.0,40.0,55.0,100,2026-11-22
+STU090,Harsh Rawat,CSE,5,Database Management Systems,11.0,,,100,2026-11-16
+STU027,Kavya Pandey,CSE,3,Python Programming,23.0,62.0,85.0,100,2026-11-22
+STU097,Simran Malhotra,ECE,5,Electromagnetic Field Theory,22.0,39.0,61.0,100,2026-11-22
+STU034,Anjali Chauhan,CSE,5,Design and Analysis of Algorithms,22.0,43.0,65.0,100,2026-11-18
+STU101,Muskan Agarwal,IT,5,Web Technology,22.0,48.0,70.0,100,2026-11-22
+STU012,Ishaan Bansal,CSE,5,Database Management Systems,23.0,43.0,66.0,100,2026-11-16
+STU100,Khushi Pandey,ME,5,Heat and Mass Transfer,22.0,49.0,71.0,100,2026-11-16
+STU017,Arjun Saxena,CSE,5,Design and Analysis of Algorithms,12.0,27.0,39.0,100,2026-11-18
+STU022,Tanvi Chauhan,IT,3,Discrete Mathematics,25.0,58.0,83.0,100,2026-11-18
+STU061,Sneha Tyagi,ECE,3,Network Analysis,19.0,45.0,64.0,100,2026-11-20
+STU047,Ayush Chauhan,IT,3,Digital Electronics,24.0,54.0,78.0,100,2026-11-20
+STU040,Vikas Tyagi,ECE,3,Digital System Design,21.0,44.0,65.0,100,2026-11-22
+STU004,Arjun Mehta,CSE,3,Data Structures,12.0,22.0,34.0,100,2026-11-16
+STU009,Rahul Gupta,CSE,3,Python Programming,21.0,54.0,75.0,100,2026-11-22
+STU008,Tanvi Reddy,CSE,5,Database Management Systems,9.0,28.0,37.0,100,2026-11-16
+STU043,Nikhil Mehta,ME,3,Materials Engineering,20.0,40.0,60.0,100,2026-11-20
+STU036,Khushi Singh,CSE,5,Compiler Design,27.0,56.0,83.0,100,2026-11-20
+STU103,Reyansh Pandey,IT,5,Computer Networks,17.0,41.0,58.0,100,2026-11-18
+STU103,Reyansh Pandey,IT,5,Database Management Systems,20.0,46.0,66.0,100,2026-11-16
+STU056,Diya Patel,CSE,5,Design and Analysis of Algorithms,16.0,32.0,48.0,100,2026-11-18
+STU024,Sneha Joshi,ME,5,Theory of Machines,17.0,41.0,58.0,100,2026-11-22
+STU013,Khushi Rawat,ME,5,Theory of Machines,22.0,39.0,61.0,100,2026-11-22
+STU061,Sneha Tyagi,ECE,3,Electronic Devices,,40.0,,100,2026-11-16
+STU081,Sai Gupta,CSE,5,Design and Analysis of Algorithms,21.0,55.0,76.0,100,2026-11-18
+STU082,Simran Mehta,ECE,3,Digital System Design,23.0,55.0,78.0,100,2026-11-22
+STU045,Simran Nair,CSE,5,Compiler Design,22.0,48.0,70.0,100,2026-11-20
+STU011,Rahul Chauhan,IT,3,Discrete Mathematics,15.0,30.0,45.0,100,2026-11-18
+STU084,Anjali Jain,IT,3,Digital Electronics,17.0,49.0,66.0,100,2026-11-20
+STU052,Yash Sharma,CSE,3,Computer Organization and Architecture,24.0,59.0,83.0,100,2026-11-20
+STU071,Vivaan Kumar,CSE,5,Compiler Design,27.0,57.0,84.0,100,2026-11-20
+STU064,Vikas Saxena,IT,3,Digital Electronics,22.0,56.0,78.0,100,2026-11-20
+STU090,Harsh Rawat,CSE,5,Design and Analysis of Algorithms,10.0,22.0,32.0,100,2026-11-18
+STU002,Shivam Pandey,IT,3,Data Structures,15.0,37.0,52.0,100,2026-11-16
+STU065,Khushi Agarwal,CSE,3,Data Structures,24.0,57.0,81.0,100,2026-11-16
+STU097,Simran Malhotra,ECE,5,Control Systems,17.0,49.0,66.0,100,2026-11-20
+STU026,Simran Singh,IT,5,Database Management Systems,23.0,49.0,72.0,100,2026-11-16
+STU057,Vikas Pandey,CSE,5,Compiler Design,23.0,56.0,79.0,100,2026-11-20
+STU093,Aadhya Gupta,IT,5,Database Management Systems,16.0,41.0,57.0,100,2026-11-16
+STU054,Khushi Tyagi,CSE,5,Design and Analysis of Algorithms,19.0,,,100,2026-11-18
+STU043,Nikhil Mehta,ME,3,Fluid Mechanics,20.0,41.0,61.0,100,2026-11-22
+STU025,Harsh Patel,IT,3,Digital Electronics,12.0,18.0,30.0,100,2026-11-20
+STU074,Anjali Agarwal,CSE,3,Data Structures,21.0,50.0,71.0,100,2026-11-16
+STU054,Khushi Tyagi,CSE,5,Web Technology,17.0,44.0,61.0,100,2026-11-22
+STU016,Pooja Kumar,IT,3,Discrete Mathematics,21.0,42.0,63.0,100,2026-11-18
+STU012,Ishaan Bansal,CSE,5,Web Technology,15.0,43.0,58.0,100,2026-11-22
+STU009,Rahul Gupta,CSE,3,Data Structures,20.0,45.0,65.0,100,2026-11-16
+STU067,Aadhya Pandey,ECE,3,Digital System Design,7.0,7.0,14.0,100,2026-11-22
+STU051,Ayush Singh,ME,3,Engineering Mechanics,30.0,70.0,100.0,100,2026-11-16
+STU097,Simran Malhotra,ECE,5,Analog Communication,19.0,44.0,63.0,100,2026-11-16
+STU007,Muskan Patel,IT,3,Object Oriented Programming,18.0,46.0,64.0,100,2026-11-22
+STU085,Mohit Yadav,CSE,3,Data Structures,10.0,34.0,44.0,100,2026-11-16
+STU058,Rahul Srivastava,IT,3,Digital Electronics,21.0,57.0,78.0,100,2026-11-20
+STU066,Deepak Sharma,ECE,5,Analog Communication,23.0,61.0,84.0,100,2026-11-16
+STU073,Kunal Agarwal,CSE,5,Database Management Systems,14.0,28.0,42.0,100,2026-11-16
+STU041,Mohit Pandey,ECE,5,Control Systems,23.0,44.0,67.0,100,2026-11-20
+STU093,Aadhya Gupta,IT,5,Software Engineering,15.0,37.0,52.0,100,2026-11-20
+STU035,Arjun Pandey,IT,5,Software Engineering,21.0,56.0,77.0,100,2026-11-20
+STU016,Pooja Kumar,IT,3,Digital Electronics,16.0,43.0,59.0,100,2026-11-20
+STU034,Anjali Chauhan,CSE,5,Web Technology,26.0,70.0,96.0,100,2026-11-22
+STU033,Riya Mishra,ME,5,Heat and Mass Transfer,13.0,29.0,42.0,100,2026-11-16
+STU003,Sneha Nair,ECE,5,Analog Communication,16.0,45.0,61.0,100,2026-11-16
+STU082,Simran Mehta,ECE,3,Network Analysis,,52.0,,100,2026-11-20
+STU017,Arjun Saxena,CSE,5,Database Management Systems,18.0,48.0,66.0,100,2026-11-16
+STU076,Rahul Reddy,CSE,3,Data Structures,22.0,63.0,85.0,100,2026-11-16
+STU004,Arjun Mehta,CSE,3,Computer Organization and Architecture,9.0,25.0,34.0,100,2026-11-20
+STU040,Vikas Tyagi,ECE,3,Electronic Devices,20.0,54.0,74.0,100,2026-11-16
+STU011,Rahul Chauhan,IT,3,Data Structures,15.0,28.0,43.0,100,2026-11-16
+STU099,Ananya Mehta,CSE,5,Web Technology,23.0,60.0,83.0,100,2026-11-22
+STU059,Vivaan Yadav,ME,5,Theory of Machines,15.0,35.0,50.0,100,2026-11-22
+STU055,Pooja Mehta,ME,5,Heat and Mass Transfer,14.0,40.0,54.0,100,2026-11-16
+STU070,Gaurav Nair,ECE,3,Digital System Design,24.0,58.0,82.0,100,2026-11-22
+STU094,Aadhya Malhotra,CSE,3,Discrete Mathematics,13.0,26.0,39.0,100,2026-11-18
+STU085,Mohit Yadav,CSE,3,Discrete Mathematics,15.0,38.0,53.0,100,2026-11-18
+STU060,Kabir Gupta,ME,3,Engineering Mechanics,11.0,40.0,51.0,100,2026-11-16
+STU052,Yash Sharma,CSE,3,Python Programming,,,,100,2026-11-22
+STU054,Khushi Tyagi,CSE,5,Database Management Systems,20.0,43.0,63.0,100,2026-11-16
+STU074,Anjali Agarwal,CSE,3,Python Programming,17.0,47.0,64.0,100,2026-11-22
+STU099,Ananya Mehta,CSE,5,Design and Analysis of Algorithms,21.0,51.0,72.0,100,2026-11-18
+STU063,Vikas Rawat,ME,3,Fluid Mechanics,18.0,45.0,63.0,100,2026-11-22
+STU106,Yash Srivastava,CSE,3,Data Structures,15.0,29.0,44.0,100,2026-11-16
+STU099,Ananya Mehta,CSE,5,Compiler Design,17.0,40.0,57.0,100,2026-11-20
+STU076,Rahul Reddy,CSE,3,Python Programming,25.0,60.0,85.0,100,2026-11-22
+STU088,Krishna Chauhan,CSE,3,Computer Organization and Architecture,,42.0,,100,2026-11-20
+STU068,Gaurav Singh,IT,3,Discrete Mathematics,13.0,40.0,53.0,100,2026-11-18
+STU051,Ayush Singh,ME,3,Thermodynamics,28.0,66.0,94.0,100,2026-11-18
+STU041,Mohit Pandey,ECE,5,Microprocessors and Microcontrollers,18.0,45.0,63.0,100,2026-11-18
+STU011,Rahul Chauhan,IT,3,Object Oriented Programming,16.0,28.0,44.0,100,2026-11-22
+STU055,Pooja Mehta,ME,5,Machine Design,16.0,42.0,58.0,100,2026-11-18
+STU048,Sakshi Agarwal,ME,3,Materials Engineering,20.0,46.0,66.0,100,2026-11-20
+STU078,Riya Tiwari,IT,3,Discrete Mathematics,21.0,51.0,72.0,100,2026-11-18
+STU065,Khushi Agarwal,CSE,3,Python Programming,24.0,66.0,90.0,100,2026-11-22
+STU027,Kavya Pandey,CSE,3,Discrete Mathematics,24.0,59.0,83.0,100,2026-11-18
+STU014,Riya Reddy,IT,5,Computer Networks,21.0,44.0,65.0,100,2026-11-18
+STU001,Arjun Patel,ECE,5,Microprocessors and Microcontrollers,20.0,30.0,50.0,100,2026-11-18
+STU104,Tanvi Singh,ECE,3,Digital System Design,9.0,14.0,23.0,100,2026-11-22
+STU013,Khushi Rawat,ME,5,Machine Design,20.0,36.0,56.0,100,2026-11-18
+STU021,Krishna Patel,CSE,5,Database Management Systems,9.0,34.0,43.0,100,2026-11-16
+STU052,Yash Sharma,CSE,3,Discrete Mathematics,22.0,51.0,73.0,100,2026-11-18
+STU009,Rahul Gupta,CSE,3,Computer Organization and Architecture,,,,100,2026-11-20
+STU066,Deepak Sharma,ECE,5,Electromagnetic Field Theory,26.0,57.0,83.0,100,2026-11-22
+STU092,Ritika Gupta,ECE,5,Control Systems,27.0,70.0,97.0,100,2026-11-20
+STU023,Aditya Malhotra,IT,3,Object Oriented Programming,22.0,57.0,79.0,100,2026-11-22
+STU085,Mohit Yadav,CSE,3,Python Programming,14.0,42.0,56.0,100,2026-11-22
+STU014,Riya Reddy,IT,5,Database Management Systems,21.0,43.0,64.0,100,2026-11-16
+STU087,Neha Pandey,CSE,5,Design and Analysis of Algorithms,19.0,33.0,52.0,100,2026-11-18
+STU067,Aadhya Pandey,ECE,3,Electronic Devices,9.0,20.0,29.0,100,2026-11-16
+STU061,Sneha Tyagi,ECE,3,Signals and Systems,23.0,56.0,79.0,100,2026-11-18
+STU004,Arjun Mehta,CSE,3,Discrete Mathematics,13.0,34.0,47.0,100,2026-11-18
+STU079,Saanvi Yadav,ME,3,Fluid Mechanics,19.0,-10.0,9.0,100,2026-11-22
+STU023,Aditya Malhotra,IT,3,Data Structures,21.0,49.0,70.0,100,2026-11-16
+STU069,Diya Tiwari,CSE,5,Design and Analysis of Algorithms,18.0,54.0,72.0,100,2026-11-18
+STU042,Krishna Nair,CSE,3,Computer Organization and Architecture,19.0,46.0,65.0,100,2026-11-20
+STU083,Tanvi Yadav,ME,5,Heat and Mass Transfer,21.0,51.0,72.0,100,2026-11-16
+STU106,Yash Srivastava,CSE,3,Python Programming,17.0,58.0,75.0,100,2026-11-22
+STU034,Anjali Chauhan,CSE,5,Compiler Design,24.0,56.0,80.0,100,2026-11-20
+STU077,Gaurav Tyagi,CSE,5,Compiler Design,25.0,61.0,86.0,100,2026-11-20
+STU104,Tanvi Singh,ECE,3,Signals and Systems,9.0,24.0,33.0,100,2026-11-18
+STU080,Aadhya Sharma,CSE,3,Python Programming,27.0,55.0,82.0,100,2026-11-22
+STU061,Sneha Tyagi,ECE,3,Digital System Design,19.0,46.0,65.0,100,2026-11-22
+STU014,Riya Reddy,IT,5,Software Engineering,15.0,32.0,47.0,100,2026-11-20
+STU091,Deepak Chauhan,IT,5,Web Technology,19.0,45.0,64.0,100,2026-11-22
+STU013,Khushi Rawat,ME,5,Manufacturing Processes,19.0,55.0,74.0,100,2026-11-20
+STU044,Arjun Mishra,CSE,5,Compiler Design,17.0,41.0,58.0,100,2026-11-20
+STU048,Sakshi Agarwal,ME,3,Thermodynamics,15.0,42.0,57.0,100,2026-11-18
+STU036,Khushi Singh,CSE,5,Database Management Systems,25.0,63.0,88.0,100,2026-11-16
+STU047,Ayush Chauhan,IT,3,Object Oriented Programming,23.0,62.0,85.0,100,2026-11-22
+STU043,Nikhil Mehta,ME,3,Thermodynamics,20.0,42.0,62.0,100,2026-11-18
+STU015,Amit Pandey,CSE,3,Computer Organization and Architecture,15.0,43.0,58.0,100,2026-11-20
+STU013,Khushi Rawat,ME,5,Heat and Mass Transfer,24.0,54.0,78.0,100,2026-11-16
+STU087,Neha Pandey,CSE,5,Database Management Systems,20.0,50.0,70.0,100,2026-11-16
+STU059,Vivaan Yadav,ME,5,Theory of Machines,15.0,35.0,50.0,100,2026-11-22
+STU064,Vikas Saxena,IT,3,Data Structures,18.0,47.0,65.0,100,2026-11-16
+STU006,Amit Malhotra,CSE,3,Discrete Mathematics,13.0,34.0,47.0,100,2026-11-18
+STU079,Saanvi Yadav,ME,3,Thermodynamics,8.0,28.0,36.0,100,2026-11-18
+STU041,Mohit Pandey,ECE,5,Analog Communication,19.0,44.0,63.0,100,2026-11-16
+STU070,Gaurav Nair,ECE,3,Electronic Devices,-4.0,47.0,43.0,100,2026-11-16
+STU048,Sakshi Agarwal,ME,3,Fluid Mechanics,15.0,27.0,42.0,100,2026-11-22
+STU097,Simran Malhotra,ECE,5,Microprocessors and Microcontrollers,17.0,34.0,51.0,100,2026-11-18
+STU074,Anjali Agarwal,CSE,3,Discrete Mathematics,21.0,56.0,77.0,100,2026-11-18
+STU086,Neha Mehta,CSE,3,Python Programming,15.0,45.0,60.0,100,2026-11-22
+STU065,Khushi Agarwal,CSE,3,Discrete Mathematics,28.0,68.0,96.0,100,2026-11-18
+STU078,Riya Tiwari,IT,3,Data Structures,25.0,54.0,79.0,100,2026-11-16
+STU038,Harsh Pandey,CSE,3,Discrete Mathematics,20.0,31.0,51.0,100,2026-11-18
+STU033,Riya Mishra,ME,5,Manufacturing Processes,9.0,24.0,33.0,100,2026-11-20
+STU038,Harsh Pandey,CSE,3,Python Programming,22.0,44.0,66.0,100,2026-11-22
+STU090,Harsh Rawat,CSE,5,Web Technology,11.0,30.0,41.0,100,2026-11-22
+STU025,Harsh Patel,IT,3,Object Oriented Programming,12.0,29.0,41.0,100,2026-11-22
+STU094,Aadhya Malhotra,CSE,3,Data Structures,16.0,49.0,65.0,100,2026-11-16
+STU022,Tanvi Chauhan,IT,3,Object Oriented Programming,21.0,48.0,69.0,100,2026-11-22
+STU083,Tanvi Yadav,ME,5,Manufacturing Processes,21.0,45.0,66.0,100,2026-11-20
+STU054,Khushi Tyagi,CSE,5,Compiler Design,19.0,42.0,61.0,100,2026-11-20
+STU031,Anjali Patel,CSE,5,Design and Analysis of Algorithms,15.0,36.0,51.0,100,2026-11-18
+STU050,Nikhil Yadav,CSE,3,Computer Organization and Architecture,23.0,49.0,72.0,100,2026-11-20
+STU006,Amit Malhotra,CSE,3,Data Structures,12.0,22.0,34.0,100,2026-11-16
+STU048,Sakshi Agarwal,ME,3,Engineering Mechanics,18.0,35.0,53.0,100,2026-11-16
+STU018,Sakshi Verma,ME,5,Theory of Machines,34.0,48.0,82.0,100,2026-11-22
+STU027,Kavya Pandey,CSE,3,Computer Organization and Architecture,25.0,59.0,84.0,100,2026-11-20
+STU068,Gaurav Singh,IT,3,Digital Electronics,14.0,27.0,41.0,100,2026-11-20
+STU088,Krishna Chauhan,CSE,3,Data Structures,20.0,54.0,74.0,100,2026-11-16
+STU026,Simran Singh,IT,5,Software Engineering,25.0,54.0,79.0,100,2026-11-20
