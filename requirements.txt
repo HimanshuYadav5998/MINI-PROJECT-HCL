@@ -1,0 +1,17 @@
+# Core Data Processing
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Exploratory Data Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Notebook Environment
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Oracle Connectivity (Thin mode works without Instant Client)
+oracledb>=2.4.0
+
+# Automated Testing
+pytest>=8.0.0

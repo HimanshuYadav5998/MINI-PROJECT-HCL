@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets (NEVER commit credentials)
+.env
+.env.*
+*.local.json
+config_local.py
+
+# Oracle Wallet, Network Config & Logs
+wallet/
+Wallet_*/
+*.sso
+*.p12
+*.jks
+tnsnames.ora
+sqlnet.ora
+*.trc
+*.log
+
+# Power BI temporary/lock files
+~$*.pbix
+*.pbix.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
